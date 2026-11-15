@@ -48,23 +48,22 @@ test('published snapshot matches the visible static APK download',async()=>{
 });
 
 // / note: The fallback snapshot records the actual GitHub publication time and signed artifact digest.
-test('verified v1.0.3 fallback matches the public release metadata',()=>{
+test('verified v1.0.4 fallback matches the public release metadata',()=>{
   const published=availableRelease([],PUBLISHED_RELEASES);
-  assert.equal(published.tag,'v1.0.3');
-  assert.equal(published.date,'2026-11-02T10:43:25Z');
-  assert.equal(published.size,99415531);
-  assert.match(published.url,/Vendora-1\.0\.3\.apk\?build=fa97752e018097eb$/);
+  assert.equal(published.tag,'v1.0.4');
+  assert.equal(published.date,'2026-11-15T13:28:37Z');
+  assert.equal(published.size,99956977);
+  assert.match(published.url,/Vendora-1\.0\.4\.apk\?build=bd2c5229dfe3c48f$/);
 });
 
 // / note: Keep release notes aligned with verified artifact metadata and cautious acceptance claims.
-test('1.0.3 release notes cover response history and cautious website delivery outcomes',async()=>{
-  const notes=await readFile(new URL('RELEASE_NOTES_1.0.3.md',import.meta.url),'utf8');
-  assert.match(notes,/Vendora 1\.0\.3 \(build 3\)/);
-  assert.match(notes,/carrier prompts and per-run results across retries/);
-  assert.match(notes,/payment confirmation alone does not claim delivery/);
-  assert.match(notes,/durable cooldown/);
-  assert.match(notes,/99,415,531 bytes/);
-  assert.match(notes,/fa97752e018097eba0ca54c6d3477efd3fedae339178ef3bc2c9632251392d32/);
+test('1.0.4 release notes cover batched pagination, animated checkout stages, and verified metadata',async()=>{
+  const notes=await readFile(new URL('RELEASE_NOTES_1.0.4.md',import.meta.url),'utf8');
+  assert.match(notes,/Vendora 1\.0\.4 \(build 4\)/);
+  assert.match(notes,/50-item/);
+  assert.match(notes,/Animated 3-stage checkout/);
+  assert.match(notes,/99,956,977 bytes/);
+  assert.match(notes,/bd2c5229dfe3c48fff24441ca3ff44d0dd9047b8d1d69e3bc624871e94177418/);
   assert.match(notes,/No physical handset, live payment or carrier delivery acceptance is claimed/);
 });
 

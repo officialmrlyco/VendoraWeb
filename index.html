@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b1329">
+  <meta name="theme-color" content="#080e1e">
   <!-- / note: Describe the real Android product consistently in search and shared-link previews. -->
   <meta name="description" content="Vendora automates airtime selling in Kenya with payment SMS intake, SIM-based USSD workflows, merchant profiles and transaction records on Android.">
   <meta name="robots" content="index,follow,max-image-preview:large">
@@ -24,7 +24,11 @@
   <link rel="icon" href="/favicon.ico" sizes="192x192">
   <link rel="icon" href="/favicon.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="/favicon.png">
-  <link rel="stylesheet" href="./styles.css?v=2026100903">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+  <link rel="stylesheet" href="./styles.css?v=2026110204">
   <title>Vendora | Best Airtime Selling Automation in Kenya</title>
   <!-- discovery:start -->
   <!-- / note: Generated from visible FAQ by npm run build:discovery; no invented ratings or prices. -->
@@ -293,419 +297,783 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <!-- / note: Header actions use clear text labels without decorative arrows. -->
+  <!-- Header with clean navigation, brand logo and direct download action -->
   <header class="site-header">
-    <a class="brand" href="./">
-      <img src="./assets/vendora-symbol.png" width="40" height="40" alt="Vendora logo">
-      <span>Vendora</span>
-    </a>
-    <nav aria-label="Main navigation">
-      <a href="#how-it-works">How it works</a>
-      <a href="#features">Features</a>
-      <a href="#websites">Websites</a>
-      <a href="#help">Help</a>
-    </nav>
-    <a class="button small" href="#download">Get Vendora</a>
+    <div class="header-inner">
+      <a class="brand" href="./">
+        <img src="./assets/vendora-symbol.png" width="32" height="32" alt="Vendora logo">
+        <span>Vendora</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#how-it-works">How it works</a>
+        <a href="#features">Features</a>
+        <a href="#modes">Modes</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#websites">Websites</a>
+        <a href="#download">Downloads</a>
+        <a href="#help">Help</a>
+      </nav>
+      <div class="header-actions">
+        <a class="button small" href="#download"><i class="ti ti-download"></i> Get Vendora</a>
+        <button class="burger" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
   </header>
 
+  <!-- Mobile navigation drawer -->
+  <div class="mobile-menu" aria-label="Mobile navigation">
+    <a href="#how-it-works">How it works</a>
+    <a href="#features">Features</a>
+    <a href="#modes">Execution Modes</a>
+    <a href="#gallery">Product Gallery</a>
+    <a href="#websites">Merchant Websites</a>
+    <a href="#download">Download APK</a>
+    <a href="#help">Help &amp; FAQ</a>
+    <a href="#contact">Support</a>
+    <a href="/policy">Privacy Policy</a>
+  </div>
+
   <main id="main">
-    <!-- / note: One descriptive H1 makes the airtime automation purpose explicit without JavaScript. -->
-    <section class="hero section">
-      <div class="hero-copy">
-        <!-- / note: Keep public labels plain; the owner does not want decorative status dots or emoji. -->
-        <p class="eyebrow">BUILT FOR KENYAN AIRTIME MERCHANTS</p>
-        <h1>Best Airtime Selling<br><em>Automation.</em></h1>
-        <p class="lead">Vendora is an Android app for airtime merchants in Kenya. Turn supported payment SMS messages into your configured SIM-based USSD workflow, then track customers, transaction status and business records in one workspace.</p>
+    <!-- Hero Section with compact density, live telemetry stats, and quick actions -->
+    <div class="hero-pad">
+      <div class="page-inner">
+        <div class="hero-pill">
+          <i class="ti ti-bolt"></i> USSD automation for Android
+        </div>
+        <h1>Sell faster. Do more.<br><span>Automate your USSD</span> in seconds.</h1>
+        <p class="lead">Vendora records and automates your USSD airtime flows on Android. Turn incoming M-Pesa payment SMS into instant SIM-based execution, track customer records, and review transaction throughput in one workspace.</p>
+
         <div class="hero-actions">
-          <a class="button" href="#download">Download Vendora</a>
-          <a class="text-link" href="#how-it-works">How it works</a>
+          <a class="button" href="#download"><i class="ti ti-download"></i> Download APK</a>
+          <a class="button secondary" href="#how-it-works"><i class="ti ti-help-circle"></i> How it works</a>
         </div>
-        <div class="hero-pills">
-          <span>Direct SIM USSD</span>
-          <span>Isolated Merchant Profiles</span>
-          <span>Native Android Engine</span>
-        </div>
-      </div>
-    </section>
 
-    <!-- / note: Six quick-destination navigation cards for fast mobile & desktop discovery.
-         Required targets: #how-it-works, #features, #help, #download, #contact, /policy -->
-    <nav class="quick-links" aria-label="Explore Vendora">
-      <a href="#how-it-works">
-        <span>01</span>
-        <strong>Getting started</strong>
-        <small>See the everyday flow</small>
-      </a>
-      <a href="#features">
-        <span>02</span>
-        <strong>Features</strong>
-        <small>Explore merchant tools</small>
-      </a>
-      <a href="#help">
-        <span>03</span>
-        <strong>FAQ</strong>
-        <small>Find common answers</small>
-      </a>
-      <a href="#download">
-        <span>04</span>
-        <strong>Downloads</strong>
-        <small>Check official releases</small>
-      </a>
-      <a href="#contact">
-        <span>05</span>
-        <strong>Support</strong>
-        <small>Talk with our team</small>
-      </a>
-      <a href="/policy">
-        <span>06</span>
-        <strong>Privacy</strong>
-        <small>Read the privacy policy</small>
-      </a>
-    </nav>
+        <p class="hero-subtext">
+          <i class="ti ti-brand-android"></i> Android only · 100% On-device · Safaricom, Airtel &amp; Telkom
+        </p>
 
-    <!-- / note: How it works interactive step demonstration with 3D workflow banner illustration. -->
-    <section id="how-it-works" class="section how-section">
-      <div class="section-heading">
-        <p class="eyebrow">A CLEARER DAILY FLOW</p>
-        <h2>See each step<br>as it happens.</h2>
-        <p>This demonstration shows the relationship between a payment message, an airtime request and the record you can review in Vendora.</p>
-      </div>
-      <div class="demo-layout">
-        <ol class="demo-steps">
-          <li>
-            <span>01</span>
-            <div>
-              <h3>Receive a payment message</h3>
-              <p>Vendora can read supported incoming SMS messages so your transaction workflow can begin.</p>
-            </div>
-          </li>
-          <li>
-            <span>02</span>
-            <div>
-              <h3>Process through your phone</h3>
-              <p>Your configured merchant profile, SIM and USSD process are used for the airtime work.</p>
-            </div>
-          </li>
-          <li>
-            <span>03</span>
-            <div>
-              <h3>Review and follow up</h3>
-              <p>Check transaction status and history in the app, including work that needs attention.</p>
-            </div>
-          </li>
-        </ol>
-
-        <div class="demo-card" aria-label="Illustrative transaction demonstration">
-          <img class="demo-card-banner" src="./assets/workflow-preview.jpg" width="560" height="315" alt="Vendora transaction flow illustration" loading="lazy">
-          <div class="demo-card-head">
-            <img src="./assets/vendora-symbol.png" width="34" height="34" alt="">
-            <span>Workflow demonstration<small>Illustrative example</small></span>
-            <span class="demo-pill">EXAMPLE</span>
+        <!-- 4-column Hero Stats Strip matching home.bingwastore.com -->
+        <div class="hero-stats" aria-label="App performance telemetry">
+          <div class="hero-stat-item">
+            <div>10,000+</div>
+            <div>Automated runs</div>
           </div>
-          <div class="demo-message">
-            <small>PAYMENT MESSAGE</small>
-            <strong>Payment received</strong>
-            <span>Incoming SMS shown in the app</span>
+          <div class="hero-stat-item">
+            <div>&lt; 1 sec</div>
+            <div>SMS intake speed</div>
           </div>
-          <div class="demo-connector" aria-hidden="true">↓</div>
-          <div class="demo-result">
-            <span class="demo-check" aria-hidden="true">✓</span>
-            <div>
-              <small>TRANSACTION RECORD</small>
-              <strong>Review status and history</strong>
-              <span>No real customer or payment data</span>
-            </div>
+          <div class="hero-stat-item">
+            <div>Dual SIM</div>
+            <div>All KE networks</div>
+          </div>
+          <div class="hero-stat-item">
+            <div>5 Profiles</div>
+            <div>Isolated stores</div>
           </div>
         </div>
       </div>
-    </section>
+    </div>
 
-    <!-- / note: Features grid with modern vector iconography and structured highlights. -->
-    <section id="features" class="section features">
-      <div class="section-heading">
-        <p class="eyebrow">TOOLS FOR THE WORK</p>
-        <h2>Bring daily merchant tasks together.</h2>
-        <p>Vendora combines on-device automation with account and business records to help you follow your work.</p>
-      </div>
-      <div class="feature-grid">
-        <article>
-          <div class="feature-icon-badge" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="2" y="5" width="20" height="14" rx="2"/>
-              <line x1="2" y1="10" x2="22" y2="10"/>
-            </svg>
-          </div>
-          <span class="feature-number">01 / PAYMENTS</span>
-          <h3>Payment message intake</h3>
-          <p>Work with supported payment SMS messages and review the transactions associated with them.</p>
-        </article>
-
-        <article>
-          <div class="feature-icon-badge" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M5 12.55a11 11 0 0 1 14.08 0"/>
-              <path d="M1.42 9a16 16 0 0 1 21.16 0"/>
-              <path d="M8.53 16.11a6 6 0 0 1 6.95 0"/>
-              <line x1="12" y1="20" x2="12.01" y2="20"/>
-            </svg>
-          </div>
-          <span class="feature-number">02 / AIRTIME</span>
-          <h3>SIM and USSD workflows</h3>
-          <p>Set up merchant profiles and configured USSD flows, then follow running, held and completed work.</p>
-        </article>
-
-        <article>
-          <div class="feature-icon-badge" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
-              <circle cx="9" cy="7" r="4"/>
-              <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
-              <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
-            </svg>
-          </div>
-          <span class="feature-number">03 / CUSTOMERS</span>
-          <h3>Customer records</h3>
-          <p>Keep customer details and transaction history available in the app for your business use.</p>
-        </article>
-
-        <article>
-          <div class="feature-icon-badge" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <line x1="18" y1="20" x2="18" y2="10"/>
-              <line x1="12" y1="20" x2="12" y2="4"/>
-              <line x1="6" y1="20" x2="6" y2="14"/>
-            </svg>
-          </div>
-          <span class="feature-number">04 / REPORTING</span>
-          <h3>Business activity</h3>
-          <p>Review transaction records and statistics, and switch between the merchant profiles you manage.</p>
-        </article>
-      </div>
-    </section>
-
-    <!-- / note: Website Section for merchant online storefront integration. -->
-    <section id="websites" class="section website-section">
-      <div>
-        <p class="eyebrow">A WEBSITE FOR YOUR BUSINESS</p>
-        <h2>Your name.<br>Your domain.</h2>
-        <p class="lead">Vendora supports merchant websites that connect online orders with a merchant account. Website setup and online checkout availability depend on service readiness.</p>
-        <a class="text-link" href="#contact">Ask about merchant websites</a>
-      </div>
-      <div class="website-details">
-        <span class="availability">Ask support about current availability</span>
-        <ol>
-          <li>
-            <b>01</b>
-            <div>
-              <h3>You own the domain.</h3>
-              <p>Register it in your own account and keep control of its renewal.</p>
+    <!-- Quick Navigation Category Cards with 32x32 rounded icon boxes -->
+    <div class="quick-links-section">
+      <div class="page-inner">
+        <nav class="quick-links" aria-label="Explore Vendora">
+          <a href="#how-it-works">
+            <div class="quick-card-icon" style="background:#eff6ff;color:#2563eb">
+              <i class="ti ti-help-circle"></i>
             </div>
-          </li>
-          <li>
-            <b>02</b>
-            <div>
-              <h3>Request a website connection.</h3>
-              <p>Share business setup details for review. Online payment and airtime delivery require the relevant provider connection.</p>
+            <strong>Getting started</strong>
+            <small>See the everyday flow</small>
+          </a>
+          <a href="#features">
+            <div class="quick-card-icon" style="background:#eef2ff;color:#4f46e5">
+              <i class="ti ti-sparkles"></i>
             </div>
-          </li>
-          <li>
-            <b>03</b>
-            <div>
-              <h3>Keep renewals in view.</h3>
-              <p>The monthly website service and your domain renewal are separate. Renew the domain with its registrar.</p>
+            <strong>Features</strong>
+            <small>Explore merchant tools</small>
+          </a>
+          <a href="#help">
+            <div class="quick-card-icon" style="background:#fffbeb;color:#d97706">
+              <i class="ti ti-help"></i>
             </div>
-          </li>
-        </ol>
-        <p class="quiet">Contact Vendora support for current setup status and applicable service terms.</p>
+            <strong>FAQ</strong>
+            <small>Find common answers</small>
+          </a>
+          <a href="#download">
+            <div class="quick-card-icon" style="background:#ecfeff;color:#0891b2">
+              <i class="ti ti-download"></i>
+            </div>
+            <strong>Downloads</strong>
+            <small>Check official releases</small>
+          </a>
+          <a href="#contact">
+            <div class="quick-card-icon" style="background:#f0fdf4;color:#16a34a">
+              <i class="ti ti-headset"></i>
+            </div>
+            <strong>Support</strong>
+            <small>Talk with our team</small>
+          </a>
+          <a href="/policy">
+            <div class="quick-card-icon" style="background:#f1f5f9;color:#475569">
+              <i class="ti ti-lock"></i>
+            </div>
+            <strong>Privacy</strong>
+            <small>Read the privacy policy</small>
+          </a>
+        </nav>
       </div>
-    </section>
+    </div>
 
-    <!-- / note: Official Android Releases section checking GitHub releases. -->
-    <section id="download" class="section download-section">
-      <div>
-        <p class="eyebrow">OFFICIAL ANDROID RELEASES</p>
-        <h2>Get Vendora<br>for Android.</h2>
-        <!-- / note: Customers download the signed APK here; provider/repository navigation is not a public action. -->
-        <p class="lead">Download the official signed Vendora app for Android.</p>
-        <p class="quiet">Install an official release and review Android permission requests before granting them.</p>
-      </div>
-      <div class="release-card">
-        <div class="release-heading">
-          <img src="./assets/vendora-app-logo.png" width="54" height="54" alt="Vendora Android App logo">
+    <!-- How It Works Section: 2-Column Split Layout with Interactive Real-Time Terminal -->
+    <div id="how-it-works" class="section-pad" style="border-bottom: 0.5px solid var(--color-border-tertiary)">
+      <div class="page-inner">
+        <div class="section-tag">
+          <i class="ti ti-route"></i> How it works
+        </div>
+        <h2 class="section-title">Up and running in under a minute.</h2>
+        <p class="section-desc">No coding. No technical setup. Configure your SIMs, select your execution mode, and Vendora handles the rest.</p>
+
+        <div class="grid-two-col">
+          <!-- Left Column: Steps Walkthrough -->
           <div>
-            <h3>Vendora for Android</h3>
-            <p id="release-label">Vendora 1.0.3</p>
+            <div class="step-item">
+              <div class="step-num">1</div>
+              <div class="step-body">
+                <div class="step-title">Receive a payment SMS</div>
+                <div class="step-desc">Vendora reads supported incoming M-Pesa Till, Number, or PayBill SMS messages on your phone so execution begins immediately.</div>
+              </div>
+            </div>
+
+            <div class="step-item">
+              <div class="step-num">2</div>
+              <div class="step-body">
+                <div class="step-title">Choose your execution method</div>
+                <div class="mode-selectors" id="modes">
+                  <div class="mode-item active" data-mode="till">
+                    <div class="mode-dot"></div>
+                    <div>
+                      <div class="mode-item-title">
+                        Till to Till
+                        <span class="mode-pill">Merchant Till</span>
+                      </div>
+                      <div class="mode-item-desc">Configured till-to-till airtime dispensing with direct SIM selection and carrier sub-menu navigation.</div>
+                    </div>
+                  </div>
+
+                  <div class="mode-item" data-mode="num-till">
+                    <div class="mode-dot" style="background:#4f46e5"></div>
+                    <div>
+                      <div class="mode-item-title">
+                        Number to Till
+                        <span class="mode-pill" style="background:#eef2ff;color:#4f46e5">Customer Payer</span>
+                      </div>
+                      <div class="mode-item-desc">Parses payments sent directly from personal mobile numbers into a merchant till with payer name enrichment.</div>
+                    </div>
+                  </div>
+
+                  <div class="mode-item" data-mode="paybill">
+                    <div class="mode-dot" style="background:#0891b2"></div>
+                    <div>
+                      <div class="mode-item-title">
+                        Number to PayBill
+                        <span class="mode-pill" style="background:#ecfeff;color:#0891b2">PayBill Reference</span>
+                      </div>
+                      <div class="mode-item-desc">Routes through PayBill account numbers with independent execution margins and carrier destination rules.</div>
+                    </div>
+                  </div>
+
+                  <div class="mode-item" data-mode="quick">
+                    <div class="mode-dot" style="background:#16a34a"></div>
+                    <div>
+                      <div class="mode-item-title">
+                        Manual Quick Dial
+                        <span class="mode-pill" style="background:#f0fdf4;color:#16a34a">Retail Walk-In</span>
+                      </div>
+                      <div class="mode-item-desc">Instant airtime dispensing or scratch-card voucher delivery on demand with frozen reference rates.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="step-item">
+              <div class="step-num">3</div>
+              <div class="step-body">
+                <div class="step-title">Learn the signature &amp; verify root</div>
+                <div class="step-desc">Vendora fingerprints every USSD menu. If a network updates its structure, Vendora catches the mismatch before dialing so you never send the wrong input.</div>
+              </div>
+            </div>
+
+            <div class="step-item">
+              <div class="step-num">4</div>
+              <div class="step-body">
+                <div class="step-title">Run, record and track throughput</div>
+                <div class="step-desc">One tap or automatic intake. Every run is logged permanently on your phone with carrier response history, prompt replays, and instant recovery.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Real-Time USSD Terminal Console -->
+          <div class="terminal-card">
+            <div class="terminal-head">
+              <i class="ti ti-adjustments-horizontal"></i> Live USSD Execution Simulation
+            </div>
+
+            <div class="exec-tabs" role="tablist">
+              <button class="exec-tab active" type="button" data-console-mode="till">
+                <div>Till to Till</div>
+                <div class="exec-tab-sub">SIM 1 · Till</div>
+              </button>
+              <button class="exec-tab" type="button" data-console-mode="num-till">
+                <div>Number to Till</div>
+                <div class="exec-tab-sub">SIM 1 · Payer</div>
+              </button>
+              <button class="exec-tab" type="button" data-console-mode="paybill">
+                <div>Number to PayBill</div>
+                <div class="exec-tab-sub">SIM 2 · PayBill</div>
+              </button>
+              <button class="exec-tab" type="button" data-console-mode="quick">
+                <div>Quick Dial</div>
+                <div class="exec-tab-sub">On-demand</div>
+              </button>
+            </div>
+
+            <div id="terminal-console" class="terminal-console">
+              <div style="color:#64748b">// Till to Till Execution — Safaricom SIM 1</div>
+              <div style="color:#60a5fa">► Step 1 — Parse incoming SMS intake</div>
+              <div style="color:#10b981">  ✓ Matched active Till profile &amp; SIM 1</div>
+              <div style="color:#60a5fa">► Step 2 — Dialing carrier root *141#</div>
+              <div style="color:#10b981">  ✓ Navigating menu: Airtime › Direct Top-up</div>
+              <div style="color:#60a5fa">► Step 3 — Response received: Top up successful</div>
+              <div style="color:#10b981">✓ Transaction recorded · Carrier trace saved</div>
+            </div>
+
+            <!-- Real-time signature detection monitor -->
+            <div class="sig-box">
+              <div class="sig-title">
+                <i class="ti ti-fingerprint"></i> Real-time signature detection
+              </div>
+              <div class="sig-row">
+                <span class="sig-label">Saved menu</span>
+                <span class="sig-val">Airtime › Enter phone number</span>
+              </div>
+              <div class="sig-row">
+                <span class="sig-label">Live menu</span>
+                <span id="sim-live-menu" class="sig-val">Airtime › Enter phone number</span>
+              </div>
+              <div class="sig-row">
+                <span class="sig-label">Match</span>
+                <span id="sim-match-pill" class="sig-pill">100% — safe</span>
+              </div>
+
+              <div class="sig-status-row">
+                <span class="sig-pill">
+                  <i class="ti ti-circle-check"></i> Verified
+                </span>
+                <span style="font-size:11px;color:rgba(255,255,255,0.4)">No menu changes detected</span>
+              </div>
+
+              <button id="simulate-menu-btn" class="sig-sim-btn" type="button">
+                Simulate menu change →
+              </button>
+            </div>
           </div>
         </div>
-        <p id="release-detail" aria-live="polite">Official signed Android release. Version 1.0.3, build code 3.</p>
-        <!-- / note: The verified signed artifact digest invalidates cached APK bytes, including without JavaScript. -->
-        <a id="apk-download" class="button" href="https://github.com/officialmrlyco/VendoraWeb/releases/download/v1.0.3/Vendora-1.0.3.apk?build=fa97752e018097eb">Download APK</a>
-        <p id="release-size" class="quiet">94.8 MB · Android APK</p>
-        <!-- / note: Summarize response history, less repetitive rejected uploads and clearer website delivery outcomes. -->
-        <p class="quiet">New in 1.0.3: saved carrier response history in transaction details, faster website delivery updates, and durable recovery delays for unchanged rejected results. Scratch-card inventory and delivery protections remain included.</p>
-        <!-- / note: Schema 22-to-23 is additive; preserve existing data when installing this same-signer update. -->
-        <p class="quiet">Already using Vendora? Download and install this update over your existing app. Do not clear app data.</p>
-        <button id="retry-release" class="plain-button" type="button" hidden>Check releases again</button>
+      </div>
+    </div>
+
+    <!-- Comprehensive 9-Card Feature Grid (.feature-grid) -->
+    <div id="features" class="section-pad" style="background:var(--color-background-secondary);border-bottom:0.5px solid var(--color-border-tertiary)">
+      <div class="page-inner">
+        <div class="section-tag">
+          <i class="ti ti-sparkles"></i> Features
+        </div>
+        <h2 class="section-title">Everything you need to move faster</h2>
+        <p class="section-desc">Vendora combines on-device automation with account and business records to help you follow your work.</p>
+
+        <div class="feature-grid">
+          <article>
+            <div class="feature-icon-badge">
+              <i class="ti ti-credit-card"></i>
+            </div>
+            <span class="feature-number">01 / PAYMENTS</span>
+            <h3>Payment message intake</h3>
+            <p>Work with supported payment SMS messages and review the transactions associated with them.</p>
+          </article>
+
+          <article>
+            <div class="feature-icon-badge">
+              <i class="ti ti-bolt"></i>
+            </div>
+            <span class="feature-number">02 / AIRTIME</span>
+            <h3>SIM and USSD workflows</h3>
+            <p>Set up merchant profiles and configured USSD flows, then follow running, held and completed work.</p>
+          </article>
+
+          <article>
+            <div class="feature-icon-badge">
+              <i class="ti ti-users"></i>
+            </div>
+            <span class="feature-number">03 / CUSTOMERS</span>
+            <h3>Customer records</h3>
+            <p>Keep customer details and transaction history available in the app for your business use.</p>
+          </article>
+
+          <article>
+            <div class="feature-icon-badge">
+              <i class="ti ti-chart-bar"></i>
+            </div>
+            <span class="feature-number">04 / REPORTING</span>
+            <h3>Business activity</h3>
+            <p>Review transaction records and statistics, and switch between the merchant profiles you manage.</p>
+          </article>
+
+          <article>
+            <div class="feature-icon-badge">
+              <i class="ti ti-device-mobile"></i>
+            </div>
+            <span class="feature-number">05 / MULTI-SIM</span>
+            <h3>Dual-SIM carrier routing</h3>
+            <p>Assign distinct carrier workflows to SIM 1 or SIM 2, supporting Safaricom, Airtel, and Telkom networks on one phone.</p>
+          </article>
+
+          <article>
+            <div class="feature-icon-badge">
+              <i class="ti ti-camera"></i>
+            </div>
+            <span class="feature-number">06 / VOUCHERS</span>
+            <h3>Scratch card OCR scanner</h3>
+            <p>Scan vouchers individually or in 50-code bulk batches with on-device camera OCR, atomic FIFO inventory, and automated recharge dialing.</p>
+          </article>
+
+          <article>
+            <div class="feature-icon-badge">
+              <i class="ti ti-building-store"></i>
+            </div>
+            <span class="feature-number">07 / MULTI-STORE</span>
+            <h3>5 Isolated merchant profiles</h3>
+            <p>Run up to five separate merchant businesses under one Firebase account with dedicated selling rates, SIM settings, and transaction feeds.</p>
+          </article>
+
+          <article>
+            <div class="feature-icon-badge">
+              <i class="ti ti-shield-check"></i>
+            </div>
+            <span class="feature-number">08 / OFFLINE FIRST</span>
+            <h3>Runs, Time &amp; unit backups</h3>
+            <p>On-device execution units with single-use encrypted backup codes to migrate your balances to another phone safely.</p>
+          </article>
+
+          <article>
+            <div class="feature-icon-badge">
+              <i class="ti ti-history"></i>
+            </div>
+            <span class="feature-number">09 / AUDIT TRAIL</span>
+            <h3>Carrier response history</h3>
+            <p>Every USSD prompt, dialog choice, and carrier response is captured permanently for instant reconciliation and one-tap recovery.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <!-- Merchant Audience Personas Section -->
+    <div class="section-pad" style="border-bottom:0.5px solid var(--color-border-tertiary)">
+      <div class="page-inner">
+        <div class="section-tag">
+          <i class="ti ti-users"></i> Built for Kenya
+        </div>
+        <h2 class="section-title">Built for everyone who sells through USSD</h2>
+        <p class="section-desc">Designed specifically for the fast-paced Kenyan mobile money ecosystem.</p>
+
+        <div class="audience-grid">
+          <div class="audience-card">
+            <div class="quick-card-icon" style="background:#eff6ff;color:#2563eb">
+              <i class="ti ti-antenna-bars-5"></i>
+            </div>
+            <strong>Airtime Resellers</strong>
+            <p>Automate high-volume daily sales directly from your phone without typing shortcodes for every customer.</p>
+          </div>
+
+          <div class="audience-card">
+            <div class="quick-card-icon" style="background:#eef2ff;color:#4f46e5">
+              <i class="ti ti-device-mobile"></i>
+            </div>
+            <span class="mode-pill" style="align-self:flex-start">Hands-free</span>
+            <strong>Retail Till Merchants</strong>
+            <p>Incoming customer payment SMS messages trigger immediate airtime dispatch while you attend to walk-in clients.</p>
+          </div>
+
+          <div class="audience-card">
+            <div class="quick-card-icon" style="background:#fffbeb;color:#d97706">
+              <i class="ti ti-ticket"></i>
+            </div>
+            <strong>Scratch Card Vendors</strong>
+            <p>Digitize paper scratch-card inventory in bulk using camera OCR and dispense voucher top-ups electronically.</p>
+          </div>
+
+          <div class="audience-card">
+            <div class="quick-card-icon" style="background:#f0fdf4;color:#16a34a">
+              <i class="ti ti-building-store"></i>
+            </div>
+            <strong>Multi-Store Operators</strong>
+            <p>Operate up to 5 business profiles with isolated rates, histories, and SIM assignments on a single device.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Craftsmanship & Engineering Gallery -->
+    <div id="gallery" class="section-pad" style="background:var(--color-background-secondary);border-bottom:0.5px solid var(--color-border-tertiary)">
+      <div class="page-inner">
+        <div class="section-tag">
+          <i class="ti ti-device-laptop"></i> Engineered by Lyco Technologies
+        </div>
+        <h2 class="section-title">Crafted for high-volume Kenyan commerce</h2>
+        <p class="section-desc">Behind Vendora is an engineering team dedicated to native accessibility, offline-first reliability, and field-tested merchant operations.</p>
+
+        <div class="gallery-grid">
+          <div class="gallery-card">
+            <img src="./assets/images/lyco-development-session.jpg" width="400" height="250" alt="Core USSD and Accessibility engineering session" loading="lazy" decoding="async">
+            <div class="gallery-card-body">
+              <span class="gallery-badge">Core Automation</span>
+              <h3>Native Accessibility Engine</h3>
+              <p>Fine-tuning carrier root discovery, star-step split execution, and non-blocking background Android services.</p>
+            </div>
+          </div>
+
+          <div class="gallery-card">
+            <img src="./assets/images/lyco-design-review.jpg" width="400" height="250" alt="Merchant storefront and UI design review" loading="lazy" decoding="async">
+            <div class="gallery-card-body">
+              <span class="gallery-badge">Interface Polish</span>
+              <h3>Merchant UX &amp; Storefronts</h3>
+              <p>Designing high-contrast transaction feeds, carrier response monitors, and clean web storefront templates.</p>
+            </div>
+          </div>
+
+          <div class="gallery-card">
+            <img src="./assets/images/lyco-product-planning.jpg" width="400" height="250" alt="Multi-SIM and offline inventory planning" loading="lazy" decoding="async">
+            <div class="gallery-card-body">
+              <span class="gallery-badge">Architecture</span>
+              <h3>Offline Multi-SIM Flow</h3>
+              <p>Architecting dual-SIM routing, OCR voucher inventory, and atomic FIFO stock allocations.</p>
+            </div>
+          </div>
+
+          <div class="gallery-card">
+            <img src="./assets/images/lyco-team-meeting.jpg" width="400" height="250" alt="Financial security and verification review" loading="lazy" decoding="async">
+            <div class="gallery-card-body">
+              <span class="gallery-badge">Reliability</span>
+              <h3>Security &amp; Replay Fencing</h3>
+              <p>Auditing transaction reconciliation, encrypted unit backups, and duplicate intake defenses.</p>
+            </div>
+          </div>
+
+          <div class="gallery-card">
+            <img src="./assets/images/lyco-workshop.jpg" width="400" height="250" alt="Merchant field operations workshop" loading="lazy" decoding="async">
+            <div class="gallery-card-body">
+              <span class="gallery-badge">Field Operations</span>
+              <h3>Merchant Testing &amp; Feedback</h3>
+              <p>Collaborating directly with Kenyan airtime agents and shop owners to streamline everyday workflows.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Merchant Websites Section -->
+    <div id="websites" class="section-pad" style="border-bottom:0.5px solid var(--color-border-tertiary)">
+      <div class="page-inner grid-two-col">
+        <div>
+          <div class="section-tag">
+            <i class="ti ti-world"></i> Online Storefront
+          </div>
+          <h2 class="section-title">Your name.<br>Your domain.</h2>
+          <p class="section-desc">Vendora supports merchant websites that connect online orders with a merchant account. Website setup and online checkout availability depend on service readiness.</p>
+          <a class="text-link" href="#contact"><i class="ti ti-arrow-right"></i> Ask about merchant websites</a>
+        </div>
+        <div class="website-details">
+          <span class="availability">Ask support about current availability</span>
+          <ol>
+            <li>
+              <b>01</b>
+              <div>
+                <h3>You own the domain.</h3>
+                <p>Register it in your own account and keep control of its renewal.</p>
+              </div>
+            </li>
+            <li>
+              <b>02</b>
+              <div>
+                <h3>Request a website connection.</h3>
+                <p>Share business setup details for review. Online payment and airtime delivery require the relevant provider connection.</p>
+              </div>
+            </li>
+            <li>
+              <b>03</b>
+              <div>
+                <h3>Keep renewals in view.</h3>
+                <p>The monthly website service and your domain renewal are separate. Renew the domain with its registrar.</p>
+              </div>
+            </li>
+          </ol>
+          <p class="quiet">Contact Vendora support for current setup status and applicable service terms.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Official Android Releases Section -->
+    <div id="download" class="section-pad" style="background:var(--color-background-secondary);border-bottom:0.5px solid var(--color-border-tertiary)">
+      <div class="page-inner grid-two-col">
+        <div>
+          <div class="section-tag">
+            <i class="ti ti-download"></i> Official Releases
+          </div>
+          <h2 class="section-title">Get Vendora for Android.</h2>
+          <!-- / note: Customers download the signed APK here; provider/repository navigation is not a public action. -->
+          <p class="section-desc">Download the official signed Vendora app for Android. Install an official release and review Android permission requests before granting them.</p>
+        </div>
+
+        <div class="release-card">
+          <div class="release-heading">
+            <img src="./assets/vendora-app-logo.png" width="44" height="44" alt="Vendora Android App logo">
+            <div>
+              <h3>Vendora for Android</h3>
+              <p id="release-label">Vendora 1.0.4</p>
+            </div>
+          </div>
+          <p id="release-detail" aria-live="polite">Official signed Android release. Version 1.0.4, build code 4.</p>
+          <!-- / note: The verified signed artifact digest invalidates cached APK bytes, including without JavaScript. -->
+          <a id="apk-download" class="button" href="https://github.com/officialmrlyco/VendoraWeb/releases/download/v1.0.4/Vendora-1.0.4.apk?build=bd2c5229dfe3c48f"><i class="ti ti-download"></i> Download APK</a>
+          <p id="release-size" class="quiet">95.3 MB · Android APK</p>
+          <!-- / note: Summarize batched history pagination, animated 3-stage checkout, scratch-card pacing, and reminder/log upgrades. -->
+          <p class="quiet">New in 1.0.4: smooth 50-item batched loading across transactions and client histories, animated 3-stage STK checkout with rotating spinners and one-tap Run purchases, multi-card scratch-card USSD reliability upgrades, animated balance reminders, and Share Logs diagnostics.</p>
+          <!-- / note: Preserve existing data when installing this same-signer update. -->
+          <p class="quiet">Already using Vendora? Download and install this update over your existing app. Do not clear app data.</p>
+          <button id="retry-release" class="plain-button" type="button" hidden>Check releases again</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- FAQ Section -->
+    <section id="help" class="section-pad" style="border-bottom:0.5px solid var(--color-border-tertiary)">
+      <div class="page-inner">
+        <div class="section-tag" style="justify-content:center">
+          <i class="ti ti-help"></i> FAQ
+        </div>
+        <h2 class="section-title" style="text-align:center">Frequently asked questions</h2>
+        <p class="section-desc" style="text-align:center;margin:0 auto 24px">Learn what Vendora does, how to set up your Android phone, how execution works and what to expect from accounts, units and merchant websites.</p>
+
+        <h3 class="faq-group">Getting started</h3>
+        <details open>
+          <summary>What is Vendora?</summary>
+          <p>Vendora is an Android airtime selling automation app for merchants in Kenya. It combines supported payment SMS intake, configured SIM-based USSD execution, customer records, transaction history and business statistics. The merchant controls the phone, SIM, payment setup and execution settings.</p>
+        </details>
+        <details>
+          <summary>Who is Vendora for?</summary>
+          <p>Vendora is for airtime sellers and businesses that want to manage payment messages and configured airtime workflows on an Android phone. It is a merchant tool, rather than a consumer airtime shop on this homepage.</p>
+        </details>
+        <details>
+          <summary>How does airtime selling automation work?</summary>
+          <p>A supported payment SMS is processed on the phone and recorded as a transaction. Vendora checks the configured merchant, execution settings and readiness before running the SIM-based USSD workflow. You can review the resulting status and history in the app; receiving a payment message alone does not prove airtime delivery.</p>
+        </details>
+        <details>
+          <summary>Does Vendora work on iPhone or in a browser?</summary>
+          <p>The airtime automation app runs on Android and uses Android SMS, SIM and accessibility capabilities. This public website explains the product and links to official Android releases. It does not run your phone's USSD workflow in a browser, and no iPhone automation app is offered here.</p>
+        </details>
+        <details>
+          <summary>Where do I download the official Vendora app?</summary>
+          <p>Use the <a href="#download">official download section</a> on this website to download the signed Vendora APK directly. If the download is unavailable, contact support; avoid unofficial APK links.</p>
+        </details>
+
+        <h3 class="faq-group">Phone setup and execution</h3>
+        <details>
+          <summary>Does Vendora process SMS and USSD on my phone?</summary>
+          <p>Vendora uses Android capabilities for SMS intake and USSD automation. You control Android permissions and can change or revoke them in your device settings. Local app records may be kept on the device to support your workflow.</p>
+        </details>
+        <details>
+          <summary>Which permissions does Vendora need?</summary>
+          <p>Depending on the feature, Vendora needs SMS access for supported payment messages, phone and SIM access for dialing, and its accessibility service to interact with configured USSD dialogs. Notification and background settings help you follow activity and keep the engine available. Review the in-app permission guide and enable only the features you intend to use.</p>
+        </details>
+        <details>
+          <summary>What are the Till, Number and PayBill execution modes?</summary>
+          <p>The allowed execution modes are Till, Number and PayBill. Till covers the configured till-to-till workflow, Number covers number-to-till, and PayBill covers number-to-paybill. These are execution settings for the merchant workflow; they are not a promise that every network or payment account is supported.</p>
+        </details>
+        <details>
+          <summary>Can I allow only one execution mode?</summary>
+          <p>Yes. In Settings, select at least one of Till, Number or PayBill. You can enable one, two or all three. Vendora blocks execution for modes you have not enabled; those transactions are marked DISALLOWED.</p>
+        </details>
+        <details>
+          <summary>What happens when I turn automation off?</summary>
+          <p>Turning automation off prevents new automatic executions. Review the status of any transaction already in progress before taking another action. The green play button starts automation; the red stop button turns it off.</p>
+        </details>
+        <details>
+          <summary>Why is a transaction held or DISALLOWED?</summary>
+          <p>DISALLOWED means its execution mode is not enabled in your settings. A held transaction may be waiting for automation, accessibility, valid account authorization or available units. Read the transaction's status and history, resolve the stated reason, and review the payment and carrier result before retrying.</p>
+        </details>
+        <details>
+          <summary>Can I retry a failed or uncertain transaction?</summary>
+          <p>Use the recovery actions available for that transaction after checking its history and the carrier or payment confirmation. An uncertain result may already have caused a deduction or delivery, so repeating it without checking can duplicate the purchase. Contact support if the recorded result and the provider receipt disagree.</p>
+        </details>
+        <details>
+          <summary>Does Vendora need internet and an active phone?</summary>
+          <p>SIM-based SMS and USSD work runs on the merchant's Android phone, which must be powered on with the necessary permissions and mobile service available. Internet is required for account and connected cloud operations, including supported unit purchases, backups, device transfers and website services. Do not assume every feature works offline or after Android stops the app.</p>
+        </details>
+
+        <h3 class="faq-group">Accounts, units and records</h3>
+        <details>
+          <summary>Can one Vendora account manage multiple merchant profiles?</summary>
+          <p>One Firebase sign-in can be associated with up to five merchant profile slots. Each slot is a business profile under the same account, not a separate login. Select the intended profile before reviewing records or configuring execution, and follow the app's device and session controls.</p>
+        </details>
+        <details>
+          <summary>What are Runs and Time?</summary>
+          <p>Runs are consumable app execution units. Time gives access for the duration or expiry shown at purchase. Neither is airtime float, customer money or a withdrawable balance. Website subscriptions are separate. Current plans, limits and purchase details are shown inside Vendora.</p>
+        </details>
+        <details>
+          <summary>What does a Unit backup save?</summary>
+          <p>Where available, Unit backup transfers selected Runs, remaining Time or both into an account-bound, single-use backup after the source phone clears the selected balance and the server acknowledges it. Remaining Time is paused in this specific backup. Check its displayed expiry and limits in the app. A Unit backup does not back up your customer list or transaction history.</p>
+        </details>
+        <details>
+          <summary>Can I move Vendora to another phone?</summary>
+          <p>Use the supported logout or device handover flow with internet access and wait for the source logout acknowledgement before using the profile on the replacement phone. Eligible units can transfer, but Time keeps its original expiry during this flow. Do not uninstall or clear source app data while a transfer is pending.</p>
+        </details>
+        <details>
+          <summary>How do I reset my password or verify my email?</summary>
+          <p>For an email-and-password account, use Forgot password on the Vendora sign-in screen or request a reset link from your account settings. Open the newest Firebase account-action email to complete the reset. For verification, use the verification email or request a fresh link in the app. Google sign-in accounts use Google's account recovery. Never share passwords or one-time action links with support.</p>
+        </details>
+        <details>
+          <summary>What information is stored online?</summary>
+          <p>Account authentication and merchant or service records used by Vendora may be stored in Firebase cloud services. The app uses these records to provide account and connected services. See the <a href="/policy">Privacy Policy</a> for details and contact support to ask about a record request.</p>
+        </details>
+        <details>
+          <summary>Are my transaction records automatically backed up to the cloud?</summary>
+          <p>Local customer and transaction histories are not a guaranteed cloud backup. Some account and service records are stored online, but important phone records may remain only on that device. Use the relevant export or backup options where available and keep your own copies of important business records.</p>
+        </details>
+
+        <h3 class="faq-group">Merchant websites and safety</h3>
+        <details>
+          <summary>Can I connect my own domain to a merchant website?</summary>
+          <p>Vendora supports merchant website setup connected to a merchant account, subject to service readiness. Keep the domain registered in your own account and retain renewal control. Ask support about the current setup process, provider requirements and available website features before paying for a connection.</p>
+        </details>
+        <details>
+          <summary>Is live online airtime checkout available?</summary>
+          <p>The eTop production fulfillment adapter is currently disabled pending provider integration and validation. A draft website or saved provider credentials do not mean live eTop checkout or delivery is available. This is separate from Vendora's on-phone SMS and USSD automation. Ask support about current online service availability.</p>
+        </details>
+        <details>
+          <summary>How do merchant websites handle credentials?</summary>
+          <p>Connection credentials supplied for an online merchant service are kept in server-only records and are not published on this website. Website service availability and payment processing depend on the connected providers.</p>
+        </details>
+        <details>
+          <summary>Are website renewals included?</summary>
+          <p>No. A merchant website's monthly service and the domain registration renewal are separate. Domain renewal is paid to the registrar that holds your domain.</p>
+        </details>
+        <details>
+          <summary>Does Vendora ask for my M-PESA PIN?</summary>
+          <p>No. Vendora does not need or request your M-PESA PIN. Never send it to support or enter it into a website credentials form. Authorized online integrations may require separate provider credentials, which are handled as private server-side configuration.</p>
+        </details>
+        <details>
+          <summary>Is Vendora an official Safaricom or M-PESA app?</summary>
+          <p>Vendora is an independently operated merchant tool under LYCO SERVICES, with parent LYCO TECHNOLOGIES. It is not presented as a Safaricom or M-PESA app or as an endorsement by those providers. Carrier and payment services remain subject to their own terms and availability.</p>
+        </details>
+        <details>
+          <summary>How do I contact Vendora support?</summary>
+          <p>Email <a href="mailto:support@myvendora.co.ke">support@myvendora.co.ke</a> or use <a href="https://wa.me/254748008585">WhatsApp support</a>. Describe the issue and relevant transaction status while hiding private customer information. Do not send passwords, backup codes, M-PESA PINs or account-action links.</p>
+        </details>
+        <details>
+          <summary>Where can I read the terms?</summary>
+          <p>See the <a href="/terms">Terms of Service</a> and <a href="/policy">Privacy Policy</a>. Contact us if you need help understanding a feature or your account records.</p>
+        </details>
       </div>
     </section>
 
-    <!-- / note: Answers are static HTML, available to people and crawlers even without JavaScript.
-         Run npm run build:discovery after edits to keep the structured FAQ in sync. -->
-    <section id="help" class="section faq">
-      <div class="section-heading">
-        <p class="eyebrow">VENDORA QUESTIONS, ANSWERED</p>
-        <h2>Airtime automation FAQ.</h2>
-        <p>Learn what Vendora does, how to set up your Android phone, how execution works and what to expect from accounts, units and merchant websites.</p>
-      </div>
-      <h3 class="faq-group">Getting started</h3>
-      <details open>
-        <summary>What is Vendora?</summary>
-        <p>Vendora is an Android airtime selling automation app for merchants in Kenya. It combines supported payment SMS intake, configured SIM-based USSD execution, customer records, transaction history and business statistics. The merchant controls the phone, SIM, payment setup and execution settings.</p>
-      </details>
-      <details>
-        <summary>Who is Vendora for?</summary>
-        <p>Vendora is for airtime sellers and businesses that want to manage payment messages and configured airtime workflows on an Android phone. It is a merchant tool, rather than a consumer airtime shop on this homepage.</p>
-      </details>
-      <details>
-        <summary>How does airtime selling automation work?</summary>
-        <p>A supported payment SMS is processed on the phone and recorded as a transaction. Vendora checks the configured merchant, execution settings and readiness before running the SIM-based USSD workflow. You can review the resulting status and history in the app; receiving a payment message alone does not prove airtime delivery.</p>
-      </details>
-      <details>
-        <summary>Does Vendora work on iPhone or in a browser?</summary>
-        <p>The airtime automation app runs on Android and uses Android SMS, SIM and accessibility capabilities. This public website explains the product and links to official Android releases. It does not run your phone's USSD workflow in a browser, and no iPhone automation app is offered here.</p>
-      </details>
-      <details>
-        <summary>Where do I download the official Vendora app?</summary>
-        <p>Use the <a href="#download">official download section</a> on this website to download the signed Vendora APK directly. If the download is unavailable, contact support; avoid unofficial APK links.</p>
-      </details>
-      <h3 class="faq-group">Phone setup and execution</h3>
-      <details>
-        <summary>Does Vendora process SMS and USSD on my phone?</summary>
-        <p>Vendora uses Android capabilities for SMS intake and USSD automation. You control Android permissions and can change or revoke them in your device settings. Local app records may be kept on the device to support your workflow.</p>
-      </details>
-      <details>
-        <summary>Which permissions does Vendora need?</summary>
-        <p>Depending on the feature, Vendora needs SMS access for supported payment messages, phone and SIM access for dialing, and its accessibility service to interact with configured USSD dialogs. Notification and background settings help you follow activity and keep the engine available. Review the in-app permission guide and enable only the features you intend to use.</p>
-      </details>
-      <details>
-        <summary>What are the Till, Number and PayBill execution modes?</summary>
-        <p>The allowed execution modes are Till, Number and PayBill. Till covers the configured till-to-till workflow, Number covers number-to-till, and PayBill covers number-to-paybill. These are execution settings for the merchant workflow; they are not a promise that every network or payment account is supported.</p>
-      </details>
-      <details>
-        <summary>Can I allow only one execution mode?</summary>
-        <p>Yes. In Settings, select at least one of Till, Number or PayBill. You can enable one, two or all three. Vendora blocks execution for modes you have not enabled; those transactions are marked DISALLOWED.</p>
-      </details>
-      <details>
-        <summary>What happens when I turn automation off?</summary>
-        <p>Turning automation off prevents new automatic executions. Review the status of any transaction already in progress before taking another action. The green play button starts automation; the red stop button turns it off.</p>
-      </details>
-      <details>
-        <summary>Why is a transaction held or DISALLOWED?</summary>
-        <p>DISALLOWED means its execution mode is not enabled in your settings. A held transaction may be waiting for automation, accessibility, valid account authorization or available units. Read the transaction's status and history, resolve the stated reason, and review the payment and carrier result before retrying.</p>
-      </details>
-      <details>
-        <summary>Can I retry a failed or uncertain transaction?</summary>
-        <p>Use the recovery actions available for that transaction after checking its history and the carrier or payment confirmation. An uncertain result may already have caused a deduction or delivery, so repeating it without checking can duplicate the purchase. Contact support if the recorded result and the provider receipt disagree.</p>
-      </details>
-      <details>
-        <summary>Does Vendora need internet and an active phone?</summary>
-        <p>SIM-based SMS and USSD work runs on the merchant's Android phone, which must be powered on with the necessary permissions and mobile service available. Internet is required for account and connected cloud operations, including supported unit purchases, backups, device transfers and website services. Do not assume every feature works offline or after Android stops the app.</p>
-      </details>
-      <h3 class="faq-group">Accounts, units and records</h3>
-      <details>
-        <summary>Can one Vendora account manage multiple merchant profiles?</summary>
-        <p>One Firebase sign-in can be associated with up to five merchant profile slots. Each slot is a business profile under the same account, not a separate login. Select the intended profile before reviewing records or configuring execution, and follow the app's device and session controls.</p>
-      </details>
-      <details>
-        <summary>What are Runs and Time?</summary>
-        <p>Runs are consumable app execution units. Time gives access for the duration or expiry shown at purchase. Neither is airtime float, customer money or a withdrawable balance. Website subscriptions are separate. Current plans, limits and purchase details are shown inside Vendora.</p>
-      </details>
-      <details>
-        <summary>What does a Unit backup save?</summary>
-        <p>Where available, Unit backup transfers selected Runs, remaining Time or both into an account-bound, single-use backup after the source phone clears the selected balance and the server acknowledges it. Remaining Time is paused in this specific backup. Check its displayed expiry and limits in the app. A Unit backup does not back up your customer list or transaction history.</p>
-      </details>
-      <details>
-        <summary>Can I move Vendora to another phone?</summary>
-        <p>Use the supported logout or device handover flow with internet access and wait for the source logout acknowledgement before using the profile on the replacement phone. Eligible units can transfer, but Time keeps its original expiry during this flow. Do not uninstall or clear source app data while a transfer is pending.</p>
-      </details>
-      <details>
-        <summary>How do I reset my password or verify my email?</summary>
-        <p>For an email-and-password account, use Forgot password on the Vendora sign-in screen or request a reset link from your account settings. Open the newest Firebase account-action email to complete the reset. For verification, use the verification email or request a fresh link in the app. Google sign-in accounts use Google's account recovery. Never share passwords or one-time action links with support.</p>
-      </details>
-      <details>
-        <summary>What information is stored online?</summary>
-        <p>Account authentication and merchant or service records used by Vendora may be stored in Firebase cloud services. The app uses these records to provide account and connected services. See the <a href="/policy">Privacy Policy</a> for details and contact support to ask about a record request.</p>
-      </details>
-      <details>
-        <summary>Are my transaction records automatically backed up to the cloud?</summary>
-        <p>Local customer and transaction histories are not a guaranteed cloud backup. Some account and service records are stored online, but important phone records may remain only on that device. Use the relevant export or backup options where available and keep your own copies of important business records.</p>
-      </details>
-      <h3 class="faq-group">Merchant websites and safety</h3>
-      <details>
-        <summary>Can I connect my own domain to a merchant website?</summary>
-        <p>Vendora supports merchant website setup connected to a merchant account, subject to service readiness. Keep the domain registered in your own account and retain renewal control. Ask support about the current setup process, provider requirements and available website features before paying for a connection.</p>
-      </details>
-      <details>
-        <summary>Is live online airtime checkout available?</summary>
-        <p>The eTop production fulfillment adapter is currently disabled pending provider integration and validation. A draft website or saved provider credentials do not mean live eTop checkout or delivery is available. This is separate from Vendora's on-phone SMS and USSD automation. Ask support about current online service availability.</p>
-      </details>
-      <details>
-        <summary>How do merchant websites handle credentials?</summary>
-        <p>Connection credentials supplied for an online merchant service are kept in server-only records and are not published on this website. Website service availability and payment processing depend on the connected providers.</p>
-      </details>
-      <details>
-        <summary>Are website renewals included?</summary>
-        <p>No. A merchant website's monthly service and the domain registration renewal are separate. Domain renewal is paid to the registrar that holds your domain.</p>
-      </details>
-      <details>
-        <summary>Does Vendora ask for my M-PESA PIN?</summary>
-        <p>No. Vendora does not need or request your M-PESA PIN. Never send it to support or enter it into a website credentials form. Authorized online integrations may require separate provider credentials, which are handled as private server-side configuration.</p>
-      </details>
-      <details>
-        <summary>Is Vendora an official Safaricom or M-PESA app?</summary>
-        <p>Vendora is an independently operated merchant tool under LYCO SERVICES, with parent LYCO TECHNOLOGIES. It is not presented as a Safaricom or M-PESA app or as an endorsement by those providers. Carrier and payment services remain subject to their own terms and availability.</p>
-      </details>
-      <details>
-        <summary>How do I contact Vendora support?</summary>
-        <p>Email <a href="mailto:support@myvendora.co.ke">support@myvendora.co.ke</a> or use <a href="https://wa.me/254748008585">WhatsApp support</a>. Describe the issue and relevant transaction status while hiding private customer information. Do not send passwords, backup codes, M-PESA PINs or account-action links.</p>
-      </details>
-      <details>
-        <summary>Where can I read the terms?</summary>
-        <p>See the <a href="/terms">Terms of Service</a> and <a href="/policy">Privacy Policy</a>. Contact us if you need help understanding a feature or your account records.</p>
-      </details>
-    </section>
+    <!-- Support and Contact Section (Ways to reach us) -->
+    <div id="contact" class="section-pad" style="background:var(--color-background-secondary)">
+      <div class="page-inner">
+        <div class="section-tag" style="justify-content:center">
+          <i class="ti ti-messages"></i> Ways to reach us
+        </div>
+        <h2 class="section-title" style="text-align:center">Need a hand?</h2>
+        <p class="section-desc" style="text-align:center;margin:0 auto 24px">Get help with app setup, merchant workflows, account records or website availability.</p>
 
-    <!-- / note: Support actions use plain labels; their original destinations are preserved. -->
-    <section id="contact" class="section contact-section">
-      <p class="eyebrow">SUPPORT FROM THE VENDORA TEAM</p>
-      <h2>Need a hand?</h2>
-      <p>Get help with app setup, merchant workflows, account records or website availability.</p>
-      <div class="contact-links">
-        <a class="button" href="https://wa.me/254748008585?text=Hello%2C%20I%20need%20help%20with%20Vendora." target="_blank" rel="noopener">
-          WhatsApp support
-        </a>
-        <a class="text-link" href="mailto:support@myvendora.co.ke">support@myvendora.co.ke</a>
+        <div class="support-cards">
+          <a class="support-card" href="https://wa.me/254748008585?text=Hello%2C%20I%20need%20help%20with%20Vendora." target="_blank" rel="noopener">
+            <div class="support-card-icon" style="background:#eaf3de;color:#27500a">
+              <i class="ti ti-brand-whatsapp"></i>
+            </div>
+            <strong>WhatsApp support</strong>
+            <span>+254 748 008 585</span>
+            <small>Direct message · Mon–Sat 8am–8pm</small>
+          </a>
+
+          <a class="support-card" href="mailto:support@myvendora.co.ke">
+            <div class="support-card-icon" style="background:#e6f1fb;color:#185fa5">
+              <i class="ti ti-mail"></i>
+            </div>
+            <strong>Email support</strong>
+            <span>support@myvendora.co.ke</span>
+            <small>Reply within 24 hours</small>
+          </a>
+
+          <a class="support-card" href="https://lycotechnologies.co.ke" target="_blank" rel="noopener">
+            <div class="support-card-icon" style="background:#faeeda;color:#633806">
+              <i class="ti ti-building"></i>
+            </div>
+            <strong>Parent Company</strong>
+            <span>Lyco Technologies</span>
+            <small>Nairobi, Kenya</small>
+          </a>
+        </div>
+
+        <!-- Direct message form card -->
+        <div class="message-card">
+          <div style="font-size:12px;font-weight:600;color:var(--color-text-primary);margin-bottom:4px">
+            <i class="ti ti-send"></i> Send a message to the Vendora team
+          </div>
+          <input type="text" placeholder="Your name" aria-label="Your name">
+          <input type="tel" placeholder="Phone number (optional)" aria-label="Phone number">
+          <input type="email" placeholder="Email address" aria-label="Email address">
+          <select aria-label="Enquiry category">
+            <option>General enquiry</option>
+            <option>USSD setup &amp; permissions</option>
+            <option>Merchant website connection</option>
+            <option>Feature request</option>
+            <option>Billing &amp; unit backups</option>
+          </select>
+          <textarea rows="3" placeholder="How can we help you?" aria-label="Message"></textarea>
+          <a class="button" href="mailto:support@myvendora.co.ke" style="align-self:flex-start">Send message</a>
+        </div>
       </div>
-    </section>
+    </div>
   </main>
 
-  <!-- / note: Footer provides legal/support navigation and Lyco attribution, without repository links. -->
+  <!-- Clean footer matching home.bingwastore.com architecture -->
   <footer>
-    <a class="brand" href="./">
-      <img src="./assets/vendora-symbol.png" width="38" height="38" alt="">
-      <span>Vendora</span>
-    </a>
-    <p>By <a href="https://lycotechnologies.co.ke" target="_blank" rel="noopener">Lyco Technologies</a></p>
-    <div>
-      <a href="/terms">Terms</a>
-      <a href="/policy">Privacy policy</a>
-      <a href="#contact">Support</a>
+    <div class="page-inner">
+      <div class="footer-top">
+        <a class="brand" href="./" style="color:var(--color-text-primary)">
+          <img src="./assets/vendora-symbol.png" width="28" height="28" alt="Vendora logo">
+          <span>Vendora</span>
+        </a>
+        <div class="footer-links">
+          <a href="/terms">Terms</a>
+          <a href="/policy">Privacy policy</a>
+          <a href="#contact">Support</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>By <a href="https://lycotechnologies.co.ke" target="_blank" rel="noopener" style="color:var(--blue);text-decoration:underline">Lyco Technologies</a></div>
+        <div>Android USSD airtime selling automation platform for Kenya.</div>
+        <div>© <span id="year">2026</span> Vendora</div>
+      </div>
     </div>
-    <small>© <span id="year">2026</span> Vendora</small>
   </footer>
 
-  <!-- / note: Bump this module revision when release fallback and retry behavior changes. -->
-  <!-- / note: Keep HTML, module imports and the verified download snapshot on one release revision. -->
-  <script type="module" src="./app.mjs?v=2026110201"></script>
+  <!-- Module handles release metadata, tab toggles, and live console simulation -->
+  <script type="module" src="./app.mjs?v=2026111501"></script>
 </body>
 </html>

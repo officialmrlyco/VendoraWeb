@@ -1,7 +1,7 @@
 // / note: Match the HTML revision so cached pages use the same validated release model.
-import {RELEASES_URL,availableRelease,officialRelease} from './public-model.mjs?v=2026110201';
+import {RELEASES_URL,availableRelease,officialRelease} from './public-model.mjs?v=2026111501';
 // / note: This verified artifact snapshot keeps the signed download available if the GitHub API is unavailable.
-import {PUBLISHED_RELEASES} from './release-info.mjs?v=2026110201';
+import {PUBLISHED_RELEASES} from './release-info.mjs?v=2026111501';
 
 const el = (id) => document.getElementById(id);
 async function json(url) {
@@ -29,7 +29,7 @@ function renderRelease(release, detail) {
 }
 
 function publishedDetail(release) {
-  if (!release.date) return 'Official signed Android release. Version 1.0.3, build code 3.';
+  if (!release.date) return 'Official signed Android release. Version 1.0.4, build code 4.';
   const date = new Date(release.date).toLocaleDateString('en-KE', {day: 'numeric', month: 'long', year: 'numeric'});
   return `Official release published ${date}.`;
 }
@@ -72,3 +72,34 @@ el('year').textContent = String(new Date().getFullYear());
 el('retry-release').addEventListener('click', loadRelease);
 // / note: The public site reads release metadata only; merchant and package configuration remain private.
 loadRelease();
+
+// / note: Interactive mobile hamburger drawer navigation.
+const burger = document.querySelector('.burger');
+const mobileMenu = document.querySelector('.mobile-menu');
+if (burger && mobileMenu) {
+  burger.addEventListener('click', () => {
+    const open = mobileMenu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', String(open));
+  });
+  mobileMenu.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', () => {
+      mobileMenu.classList.remove('open');
+      burger.setAttribute('aria-expanded', 'false');
+    });
+  });
+}
+
+// / note: Interactive execution mode switcher tabs.
+const execTabs = document.querySelectorAll('.exec-tab');
+if (execTabs.length) {
+  execTabs.forEach((tab) => {
+    tab.addEventListener('click', () => {
+      const targetId = tab.dataset.target;
+      document.querySelectorAll('.exec-tab').forEach((t) => t.classList.remove('active'));
+      document.querySelectorAll('.exec-panel').forEach((p) => p.classList.remove('active'));
+      tab.classList.add('active');
+      const panel = document.getElementById(targetId);
+      if (panel) panel.classList.add('active');
+    });
+  });
+}

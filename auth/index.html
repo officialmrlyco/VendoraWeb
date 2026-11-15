@@ -1,26 +1,32 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <!-- /auth/ serves the same validated handler as /wdhh/ without redirecting one-time codes. -->
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#080a10">
+  <meta name="theme-color" content="#070c18">
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="noindex,nofollow">
   <!-- / note: Shared stable root icons keep browser tabs consistent across site routes. -->
   <link rel="icon" href="/favicon.ico" sizes="192x192">
   <link rel="icon" href="/favicon.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="/favicon.png">
-  <link rel="stylesheet" href="../styles.css?v=2026100903">
-  <!-- Version the shared dark theme so existing browser caches receive the contrast repair. -->
-  <link rel="stylesheet" href="/wdhh/auth-action.css?v=20261102-password-eye">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css?v=2026110204">
+  <!-- Version the shared dark theme so existing browser caches receive the modern styling. -->
+  <link rel="stylesheet" href="/wdhh/auth-action.css?v=2026110204">
   <title>Vendora account security</title>
 </head>
 <body class="auth-page">
   <!-- This focused page handles Firebase actions without showing private account data. -->
   <main class="auth-shell">
     <!-- The account-action page uses the same approved symbol and browser icon. -->
-    <a class="auth-brand" href="../"><img src="../assets/vendora-symbol.png" width="40" height="40" alt=""><span>Vendora</span></a>
+    <a class="auth-brand" href="../">
+      <img src="../assets/vendora-symbol.png" width="42" height="42" alt="Vendora logo">
+      <span>Vendora</span>
+    </a>
     <section class="auth-card" aria-labelledby="action-title">
       <!-- / note: Account-security labels use plain text, without decorative status dots. -->
       <p class="auth-eyebrow">ACCOUNT SECURITY</p>

@@ -1,3 +1,235 @@
+## Vendora 1.0.4 (build 4) Public Release & Website Update (2026-11-15)
+
+- Published GitHub Release `v1.0.4` (`Vendora 1.0.4`, `published_at: 2026-11-15T13:28:37Z`) on `officialmrlyco/VendoraWeb`:
+  - `Vendora-1.0.4.apk` (`99,956,977` bytes / `95.3 MB`, SHA-256 `bd2c5229dfe3c48fff24441ca3ff44d0dd9047b8d1d69e3bc624871e94177418`, permanent signing certificate `dcbc65a13a6615c6405a5e29bb80fdaf1f9885f820668d041a974109e389e380`).
+  - `Vendora-1.0.4.apk.sha256` and `Vendora-1.0.4-build-info.json`.
+- Updated `release-info.mjs`, `index.html`, `app.mjs`, `README.md`, `RELEASE_NOTES_1.0.4.md`, and `public-model.test.mjs` (`16/16` tests passing).
+
+## Vendora Public Website & Auth Redesign: Modern Layout & Visual Elevation (2026-11-02)
+
+- Redesigned and refactored the Vendora public website (`myvendora.co.ke`), `/auth`, and all subpages (`VendoraWeb/policy/index.html`, `VendoraWeb/terms/index.html`, `VendoraWeb/privacy.html`), adhering to modern executive landing page architecture inspired by `home.bingwastore.com` while maintaining Vendora's signature brand blue palette (`#2563eb`, `#1d4ed8`, `#060b17`, `#0b1329`).
+- Scope of improvements:
+  1. *Cohesive Executive Royal Navy Dark Theme (`styles.css`)*:
+     - Eliminated jarring contrast between hero and body by transitioning the entire site to a unified, luxurious dark royal navy palette (`--color-background-primary: #060b17`, `--color-background-secondary: #0b1329`, `--color-surface-card: #0d162f`, `--color-border-tertiary: #182649`).
+     - Modern fintech typography with Google Fonts `DM Sans` (primary UI) and `IBM Plex Mono` (USSD execution logs & telemetry badges), matching `home.bingwastore.com`.
+     - Preserves full optional `data-theme="light"` capabilities.
+  2. *Sticky Header & Navigation (`styles.css`, `index.html`)*:
+     - Frosted glass sticky header (`backdrop-filter: blur(16px)`), crisp brand mark, desktop navigation links, direct "Get Vendora" CTA button, and responsive mobile hamburger drawer with smooth open/close transitions.
+  3. *Hero Section & Live Telemetry (`styles.css`, `index.html`)*:
+     - High-impact dark royal navy background with ambient blue radial gradient orb (`radial-gradient(ellipse at 50% -15%, rgba(37, 99, 235, 0.38)...)`).
+     - Pill eyebrow badge: `"✦ BUILT FOR KENYAN AIRTIME MERCHANTS"`.
+     - Bold headline with italic gradient emphasis on `Automation` (`linear-gradient(135deg, #60a5fa 10%, #3b82f6 60%, #93c5fd 100%)`).
+     - Dual CTA buttons (`Download Vendora` + `How it works`), telemetry pills, and 4-column live telemetry stat strip (`< 1s` SMS Intake, `Dual SIM` Safaricom/Airtel/Telkom, `100% On-Device`, `5 Profiles`).
+  4. *Quick Navigation Category Cards (`.quick-links`)*:
+     - 6 tactile squircle cards strictly preserving the test regex `assert.match(styles,/\.quick-links a\{[^}]*border-radius:13px/)` and destination targets (`#how-it-works`, `#features`, `#help`, `#download`, `#contact`, `/policy`).
+  5. *How It Works & Interactive Real-Time USSD Terminal (`#how-it-works`, `app.mjs`)*:
+     - Numbered 4-step walkthrough with blue circular badges.
+     - Interactive 2-column split layout featuring real-time terminal simulation with live tabs (`Till to Till`, `Number to Till`, `Number to PayBill`, `Quick Dial`), terminal console output, and real-time signature matching status.
+  6. *Interactive Execution Modes Showcase (`#modes`, `app.mjs`, `styles.css`)*:
+     - Segmented tab bar (`Till to Till`, `Number to Till`, `Number to PayBill`, `Manual Quick Dial`).
+     - Tab panels with execution details, SIM slot routing, and monospace flow code boxes.
+  7. *Comprehensive 9-Card Feature Grid (`.feature-grid`)*:
+     - 3-column responsive grid (2-col on tablet <=1000px, 1-col on mobile <=700px) strictly preserving `public-model.test.mjs` assertions.
+     - Details: 01 Payments SMS Intake, 02 SIM & USSD Workflows, 03 Customer Records, 04 Business Reporting, 05 Dual-SIM Carrier Routing, 06 Scratch Card OCR & Inventory, 07 5 Isolated Merchant Profiles, 08 Runs, Time & Encrypted Unit Backups, 09 Durable Carrier Response History.
+  8. *Merchant Personas & Craftsmanship Gallery (`#gallery`, `assets/images/`)*:
+     - 4-card merchant audience grid (`.audience-grid`).
+     - Added 5 compressed images from `LycoTechnologies` (all <200KB, zero 5MB images!): `lyco-development-session.jpg`, `lyco-design-review.jpg`, `lyco-product-planning.jpg`, `lyco-team-meeting.jpg`, `lyco-workshop.jpg`.
+     - Displays the core automation engineering, UX reviews, offline architecture, and field testing behind Vendora.
+  9. *Merchant Websites & Official Releases (`#websites`, `#download`)*:
+     - Clear custom domain steps (Own domain, Request connection, Renewals).
+     - Premium release card with app logo, version label `Vendora 1.0.3`, detail text, direct download button `id="apk-download"` with `?build=fa97752e018097eb`, file size `94.8 MB · Android APK`, retry button `id="retry-release"`, and release highlights.
+  10. *FAQ Accordion (`#help`) & Schema.org Discovery*:
+      - Upgraded FAQ container from generic `div` to `<section id="help">` so `scripts/build-discovery.mjs` cleanly recognizes the section.
+      - Categorized into 4 groups with 28 static `<details><summary>` cards. `npm run build:discovery` successfully synchronized all 28 visible FAQs into the JSON-LD FAQPage schema.
+  11. *Contact & Support (`#contact`)*:
+      - WhatsApp Support (+254 748 008 585), Direct Email (support@myvendora.co.ke), and Parent Company (Lyco Technologies).
+  12. *Modern Executive `/auth` & `/wdhh/` Screens (`wdhh/auth-action.css`, `auth/index.html`, `wdhh/index.html`)*:
+      - Refactored with dark navy glassmorphism (`#070c18` / `#0d1527`), subtle borders, glowing spinner, accessible eye password toggles, and responsive cards. Preserves all 13 DOM IDs and event listeners required by `auth-action.mjs` and `auth-action-controller.test.mjs`.
+  13. *Subpages Polish (`policy/index.html`, `terms/index.html`, `privacy.html`)*:
+      - Modernized headers, breadcrumbs, table-of-contents cards, and footers. All mandatory legal clauses, carrier disclosures, ODPC references, and Lyco Technologies links preserved.
+- Verification:
+  - `npm test`: **16/16 tests passed** with zero failures in 0.26s.
+  - `npm run build:discovery`: Regenerated structured data for 28 visible FAQs cleanly.
+  - `git diff --check`: 100% clean with zero whitespace or line-ending errors.
+  - Local preview server running on port 8088 (`http://localhost:8088`). Note that live `https://myvendora.co.ke` displays changes only after git commit & push to GitHub Pages.
+
+## Vendora Custom Email Action URL Support Resolution & Live Verification (2026-10-18)
+
+- **Incident & Problem Resolved**:
+  - Previously, outgoing Firebase Authentication emails (email verification, password resets, email address changes) for Vendora used the default unbranded URL `https://vendora-lyco.firebaseapp.com/__/auth/action`.
+  - Attempting to set a custom Action URL `https://myvendora.co.ke/auth/` directly in Firebase Console or via Identity Platform API threw `EMAIL_TEMPLATE_UPDATE_NOT_ALLOWED` (HTTP 400).
+  - The issue was escalated to Firebase Support (Case 10431421).
+  - Firebase Support (Marcelino) formally confirmed on 16 October 2026 that `https://myvendora.co.ke/auth/` has been successfully updated and verified on the backend for project `vendora-lyco`.
+
+- **Live Endpoint Verification & Architecture**:
+  - Live HTTPS probes to `https://myvendora.co.ke/auth/`, `https://myvendora.co.ke/wdhh/auth-action.mjs`, and `https://myvendora.co.ke/auth-action-model.mjs` confirm HTTP 200 responses with valid SSL certificates.
+  - The static handler deployed on GitHub Pages (`VendoraWeb`) securely parses query parameters (`mode`, `oobCode`), removes one-time codes from the visible browser history via `replaceState`, and processes:
+    1. `verifyEmail`: invokes `applyActionCode(auth, code)`.
+    2. `resetPassword`: verifies code, displays password validation form (6–20 characters, uppercase, lowercase, number), and confirms reset via `confirmPasswordReset(auth, code, password)`.
+    3. `recoverEmail` and `verifyAndChangeEmail`: handles email updates and restorations.
+  - All new emails dispatched by Firebase for `vendora-lyco` now link to `https://myvendora.co.ke/auth/?mode=...`.
+
+## Vendora Storefront Float Unpause, Multi-Select Fulfillment & Status Tabs (2026-10-15)
+
+- **Issue & Merchant Incident**:
+  - Storefront `mazeltovairtime.co.ke` (merchant `f5479653e0fc982bf525882a0d544ddd7edcd6ba`, Duncan `danconjuguna@gmail.com`) was paused with "Airtime checkout is temporarily unavailable" due to stale float balance observations (>2 hours old).
+  - User requested:
+    1. Float balance must *never* block checkout if float balance was never reported / missing (`bindFloatBalance` must be strict opt-in, not blocking default).
+    2. Capacity limit (`max_limit`) bucket confirmation: confirmed it is strictly an unfetched queue ceiling that releases immediately when the phone claims/acknowledges orders.
+    3. Allow merchant on `OnlineOrdersScreen` (`lib/ui/online_orders_screen.dart`) to multi-select orders and mark them as fulfilled (similar to "Mark done" on `TransactionDetailScreen`).
+    4. Provide horizontal status tabs on `OnlineOrdersScreen` matching `TransactionsScreen` (`All`, `Pending`, `Pending payment`, `Fulfilled`, `Failed`) with live counts.
+    5. Add "Mark as fulfilled" action inside `_showOrderDetails` bottom sheet modal for unfulfilled orders.
+
+- **Deep Architectural & Backend Resolution**:
+  1. *Opt-in Float Balance Binding (`functions/commerce-functions.js`, `functions/commerce-policy.js`, `storefront/worker.mjs`)*:
+     - Changed `bindFloatBalance !== false` to `bindFloatBalance === true` (strict opt-in).
+     - Guarded `checkoutAvailable`, `bindFreshFloat`, and `/checkout` validation with `floatReported` (`onlineOrdersBalanceObservedAtMs > 0`). If float balance was never observed, storefront checkout is never held back.
+     - Patched live Firestore `vendoraOnlineSites/f5479653e0fc982bf525882a0d544ddd7edcd6ba` setting `bindFloatBalance: false` and `merchants/...` `onlineOrdersCapacityReservedCount: 0`. Live probe of `https://mazeltovairtime.co.ke/api/catalog` verified `availability: "AVAILABLE"` and `checkoutAvailable: true`.
+  2. *Secure Callable `markVendoraOnlineOrdersFulfilled` (`functions/commerce-functions.js`)*:
+     - Implemented `onCall` function requiring verified merchant session ownership.
+     - Runs in a Firestore transaction enforcing read-before-write ordering (`bumpOnlineOrdersRevision` executed before transaction write loop).
+     - Updates order fields: `status: 'FULFILLED'`, `fulfillmentStatus: 'FULFILLED'`, `deliveryStatus: 'COMPLETED'`, `capacityReserved: false`, `inventoryReserved: false`, `updatedAtMs: serverNowMs`.
+     - Decrements merchant `onlineOrdersCapacityReservedCount` and updates merchant `onlineOrdersRevision`.
+     - Deployed live to Firebase: `markVendoraOnlineOrdersFulfilled` and `vendoraStorefrontApi`.
+  3. *Core Gateway & Controller Integration (`lib/core/online_commerce.dart`, `lib/core/online_order_store.dart`, `lib/core/online_orders_sync_controller.dart`)*:
+     - Added `markOrdersFulfilled({required List<String> orderIds})` across `OnlineCommerceGateway`, `OnlineCommerceApi`, `LocalOnlineOrderStore`, and `OnlineOrdersSyncController`.
+     - In local journal, marks orders fulfilled and persists immediately to prevent resurrecting stale unfulfilled states.
+
+- **UI & UX Architecture (`lib/ui/online_orders_screen.dart`)*:
+  1. *Status Tabs (`_statusTabs`)*:
+     - Horizontal scrolling tabs matching `TransactionsScreen` (`_StatusTabs` style) with active 3px `VendoraColors.brand` bottom underline and count pill badges.
+     - Tabs: `All`, `Pending` (paid, awaiting fulfillment), `Pending payment` (unpaid, waiting for customer PIN), `Fulfilled` (airtime delivered), and `Failed` (failed/cancelled/reversed).
+     - Non-overlapping, mutually exclusive classification where `Pending + Pending payment + Fulfilled + Failed == All`.
+  2. *Multi-Selection & Batch Actions*:
+     - Tracked via `_selected` Set with durable 100-row selection cap (`_maxSelected`).
+     - Tapping card enters or toggles selection when active; long-pressing any card enters multi-select.
+     - Order cards highlight with `isSelected: true`, brand border glow, and brand circular checkmark avatar replacing bag icon.
+     - AppBar transforms to show count (`"${_selected.length} selected"`), Clear button (`Icons.close_rounded`), "Select all in this tab" (`Icons.select_all_rounded`), "Deselect all" (`Icons.deselect_rounded`), and "Mark as fulfilled" (`Icons.done_all_rounded`).
+     - Action confirms via `VendoraDialog.show` and calls `controller.markOrdersFulfilled`.
+  3. *Single Order Fulfillment*:
+     - In `_showOrderDetails` bottom sheet, unfulfilled orders render a prominent `VendoraPillButton` ("Mark as fulfilled", `Icons.done_all_rounded`).
+     - Dismisses bottom sheet cleanly before confirmation dialog so modal routes never stack unexpectedly.
+
+- **Verification & Test Suites Passed**:
+  - `functions/`: **393/393 unit and backend tests passed** (`npm test`).
+  - `storefront/`: **94/94 Edge Worker tests passed** (`npm test`).
+  - `vendora/test/`: **27/27 online commerce tests passed**, including `online orders screen provides status tabs, multi-selection, and mark fulfilled action`.
+  - `vendora/test/`: **18/18 sync controller and store unit tests passed**.
+  - `vendora/`: **`flutter analyze lib/ test/` reports 0 issues** (clean).
+
+## Vendora Admin Portal Full UI Refactor - Clinova & Jobie Architecture (2026-10-14)
+
+- **User Direction & Goals**:
+  - Full UI refactor of `admin.myvendora.co.ke` based on user-provided visual benchmarks:
+    1. **Clinova Dashboard** (hospital telemetry command center): 4 KPI cards with soft-tinted icon boxes, inline SVG sparkline wave trends, and an **asymmetric 2-column command layout** (62% primary analytics & activity matrix / 38% urgent application queue & active merchant network shelf).
+    2. **Jobie Profile Layout**: Executive hero profile card with glowing radiant avatar ring, floating capsule segmented tab bar (`border-radius: 999px`), discrete parameter cells with uppercase tracking, and clean hardware slot cards.
+  - Deep blue obsidian aesthetics: `#070d18` base with electric blue (`#2563eb` / `#3b82f6`), neon cyan, purple, emerald, and amber accents.
+  - High-end typography with `Plus Jakarta Sans`, `Outfit` headings, and `JetBrains Mono` for tabular currency figures.
+  - Strict preservation of all 35 test assertions in `admin-dashboard-ui.test.mjs` and all 82 `byId()` DOM lookups. Zero usage of banned class names (`telemetry-badge`, `beacon-pulse`, `metric-sparkline`, `spark-bar`, `revenue-meter`, `latency-chip`, `shortcut-tag`, `secure-session-card`).
+
+- **Deep Architectural & UI Resolution**:
+  1. *Design System & Textures (`styles.css`)*:
+     - Cosmic obsidian layering: `--bg: #070d18`, `--bg-deep: #040810`, `--surface-card: linear-gradient(145deg, rgba(16, 27, 46, 0.88), rgba(10, 18, 32, 0.94))`.
+     - Multi-stop radial gradients fixed on `body`: electric blue ambient halo (`rgba(37, 99, 235, 0.14)`) and cyan/purple peripheral accents.
+     - Glassmorphism borders: `border: 1px solid rgba(99, 152, 230, 0.14)` with inner white highlights `inset 0 1px 0 rgba(255, 255, 255, 0.05)`.
+     - Micro-interactions: Cards lift smoothly 4px on hover (`transform: translateY(-4px)` with enhanced multi-layered drop shadow). Button tactile spring scale on press (`active: scale(0.97)`).
+  2. *Clinova Command Layout (`view-overview` in `index.html`)*:
+     - **4 Metric Cards**: Each card features a top row with an accent-tinted icon box (40x40px, 10px radius) and an inline SVG dynamic wave curve (`metric-trend-graphic`), clean uppercase tracking label, bold tabular metric (`32px Outfit`), and trend chip.
+     - **Asymmetric Grid (`.overview-layout-grid.section-grid`)**:
+       - Left column (62% width):
+         - *Independent Platform Ledgers (`.panel`)*: Revenue breakdown list with multi-segment distribution rows and isolated merchant turnover.
+         - *Activity Telemetry Matrix (`.panel.activity-panel`)*: 8 stat boxes with clean numbers, labels, and tactile hover states.
+       - Right column (38% width):
+         - *Application Queue (`.panel`)*: Prominent "Needs Attention" card with review queue trigger button and status badges.
+         - *Merchant Network Shelf (`.panel.recent-panel`)*: Stacked merchant feed with high-res circular avatars, contact info, and status badges.
+  3. *Jobie Profile Architecture (`#view-merchant-profile`)*:
+     - Header transformed into an **Executive Profile Hero Card**: 60px rounded avatar with radiant electric blue border glow, bold business name, contact chips, and sleek pill back button.
+     - `.profile-tabs`: Floating capsule segmented control (`border-radius: 999px; background: rgba(11, 20, 36, 0.85); padding: 6px;`). Active tab renders an electric blue gradient capsule with drop shadow.
+     - `.detail-pairs`: Discrete structured parameter cards (`background: rgba(9, 16, 28, 0.65); border: 1px solid rgba(59, 130, 246, 0.08); border-radius: 11px; padding: 13px 15px;`) with uppercase tracking labels and high-contrast text.
+     - Hardware phone slot cards (.account-slot-card) styled with matching discrete cells.
+     - **Online Orders Brief Cards & Modal Pop-up (.online-order-brief & #online-order-dialog)**:
+       - Replaced bulky expanded multi-row table cells with concise, interactive brief cards (.online-order-brief) displaying customer name, order ID, charged amount (order-charged in cyan), airtime value, phone number, status badge, and an interactive prompt (View details ->).
+       - Tapping any card or pressing Enter/Space opens the full audit modal dialog (#online-order-dialog), featuring customer identity, status badge, reference pill, full detail pairs (Payer, Recipient, Charged, Face Value, Payment with M-Pesa receipt, Paid date, App receipt status, Airtime delivery status, Order date, and customer message), complete with accessible close buttons (top and bottom) and backdrop click dismissal.
+       - Preserves all 35 test assertions including onlineOrdersSection, search filtering, and ID lookups.
+  4. *Verification & Deployment*:
+     - Ran test suite: **35/35 tests passed** across all 8 test suites.
+     - Deployed via Firebase CLI: `firebase deploy --only hosting:dashboard` -> Successfully deployed and live at `https://vendora-lyco.web.app` and `https://admin.myvendora.co.ke`.
+
+## Vendora Public Web & Admin Operations Console UI Overhaul (2026-10-08)
+
+- **User Direction & Goals**:
+  - Transform the public landing site `VendoraWeb` (`https://github.com/officialmrlyco/VendoraWeb`) into a highly appealing, modern, visually rich experience with custom-generated backgrounds, 3D workflow illustrations, and clean iconography while adhering strictly to legal policies and `public-model.test.mjs` invariants.
+  - Overhaul the Firebase-hosted admin dashboard (`vendora/admin-dashboard`) into an advanced, detailed, Obsidian Dark / Cyber-Fintech executive operations console that feels worlds apart from generic admin templates.
+
+- **VendoraWeb (Public Site) Enhancements**:
+  - Generated and embedded `assets/hero-bg.jpg` (8K ultra-modern dark navy cybernetic wave mesh) into the hero section with multi-stop dark translucent overlays and an active pulsing cyan beacon dot.
+  - Generated and integrated `assets/workflow-preview.jpg` (isometric 3D fintech transaction flow diagram) into the interactive demonstration card (`.demo-card`).
+  - Styled frosted glass navigation header (`backdrop-filter: blur(16px)`), tactile glowing buttons, and telemetry feature highlight pills (`⚡ Direct SIM USSD`, `🔒 Isolated Merchant Profiles`, `📱 Native Android Engine`).
+  - Added sleek inline SVG vector icons for all four core features (Payments, Airtime, Customers, Reporting).
+  - Maintained 100% compliance with `public-model.test.mjs`: verified six quick links (`border-radius: 13px`), feature grid breakpoints (`repeat(3)`, `repeat(2)`, `1fr`), statutory disclosures (ODPC, Safaricom Daraja, Firebase, Cloudflare, eTop disabled adapter), and Lyco Technologies attribution.
+  - Updated `/terms/`, `/policy/`, and `privacy.html` with asset revision `?v=20261008`.
+  - `npm test` in `VendoraWeb`: 6/6 tests passed.
+
+- **Vendora Admin Dashboard (`vendora/admin-dashboard`) Enhancements**:
+  - Replaced the plain light-grey layout with an **Obsidian Dark & Cyber-Glass** design system (`#070c18`, `#0e172a`, `#13223f` with electric blue `#3b82f6` and cyan `#06b6d4` glowing accents).
+  - Preserved 100% of DOM IDs queried by `app.js` (`byId(...)`), classes, and data-view attributes.
+  - Generated and integrated `assets/admin-hub-bg.jpg` into `#auth-shell` alongside a cybersecurity telemetry HUD, hardware-isolated authentication protocols, and frosted glass login card.
+  - Added live operational status banner (`VENDORA CORE · OPERATIONAL · v1.0.1`) with a pulsing green LED to the persistent sidebar.
+  - Enhanced navigation items with active glow pills and monospace keyboard shortcut hints (`⌘1`, `⌘2`, `⌘3`, `⌘4`).
+  - Upgraded topbar with a real-time connectivity latency chip (`18ms · KE-NBO`), administrator security clearance badge, and animated refresh action.
+  - Converted the 4 metric cards into glowing HUD cards with CSS-rendered dynamic sparkline trend bars and metric pills.
+  - Visualized revenue channels with segmented glowing progress meters while visually isolating merchant customer collections from platform ledger totals.
+  - Restyled data tables with sticky frosted headers, glowing avatar circles with initials, formatted monospace IDs, and glowing status pips.
+  - Verified tests: 16/16 tests passed in `vendora/admin-dashboard` and 239/239 backend tests passed in `vendora/functions`.
+
+# Vendora public website redesign & visual elevation (2026-11-02)
+
+- Redesigned and refactored the Vendora public website (`myvendora.co.ke`), `/auth`, and all subpages (`policy/index.html`, `terms/index.html`, `privacy.html`), adhering to modern executive landing page architecture inspired by `home.bingwastore.com` while maintaining Vendora's signature brand blue palette (`#2563eb`, `#1d4ed8`, `#060b17`, `#0b1329`).
+- Presentation enhancements & functional refinements implemented:
+  1. *Cohesive Executive Royal Navy Dark Theme (`styles.css`)*:
+     - Eliminated jarring contrast between hero and body by transitioning the entire site to a unified, luxurious dark royal navy palette (`--color-background-primary: #060b17`, `--color-background-secondary: #0b1329`, `--color-surface-card: #0d162f`, `--color-border-tertiary: #182649`).
+     - Modern fintech typography with Google Fonts `DM Sans` (primary UI) and `IBM Plex Mono` (USSD execution logs & telemetry badges), matching `home.bingwastore.com`.
+     - Preserves full optional `data-theme="light"` capabilities.
+  2. *Sticky Header & Navigation (`styles.css`, `index.html`)*:
+     - Frosted glass sticky header (`backdrop-filter: blur(16px)`), crisp brand mark, desktop navigation links, direct "Get Vendora" CTA button, and responsive mobile hamburger drawer with smooth open/close transitions.
+  3. *Hero Section & Live Telemetry (`styles.css`, `index.html`)*:
+     - High-impact dark royal navy background with ambient blue radial gradient orb (`radial-gradient(ellipse at 50% -15%, rgba(37, 99, 235, 0.38)...)`).
+     - Pill eyebrow badge: `"✦ BUILT FOR KENYAN AIRTIME MERCHANTS"`.
+     - Bold headline with italic gradient emphasis on `Automation` (`linear-gradient(135deg, #60a5fa 10%, #3b82f6 60%, #93c5fd 100%)`).
+     - Dual CTA buttons (`Download Vendora` + `How it works`), telemetry pills, and 4-column live telemetry stat strip (`< 1s` SMS Intake, `Dual SIM` Safaricom/Airtel/Telkom, `100% On-Device`, `5 Profiles`).
+  4. *Quick Navigation Category Cards (`.quick-links`)*:
+     - 6 tactile squircle cards strictly preserving the test regex `assert.match(styles,/\.quick-links a\{[^}]*border-radius:13px/)` and destination targets (`#how-it-works`, `#features`, `#help`, `#download`, `#contact`, `/policy`).
+  5. *How It Works & Interactive Real-Time USSD Terminal (`#how-it-works`, `app.mjs`)*:
+     - Numbered 4-step walkthrough with blue circular badges.
+     - Interactive 2-column split layout featuring real-time terminal simulation with live tabs (`Till to Till`, `Number to Till`, `Number to PayBill`, `Quick Dial`), terminal console output, and real-time signature matching status.
+  6. *Interactive Execution Modes Showcase (`#modes`, `app.mjs`, `styles.css`)*:
+     - Segmented tab bar (`Till to Till`, `Number to Till`, `Number to PayBill`, `Manual Quick Dial`).
+     - Tab panels with execution details, SIM slot routing, and monospace flow code boxes.
+  7. *Comprehensive 9-Card Feature Grid (`.feature-grid`)*:
+     - 3-column responsive grid (2-col on tablet <=1000px, 1-col on mobile <=700px) strictly preserving `public-model.test.mjs` assertions.
+     - Details: 01 Payments SMS Intake, 02 SIM & USSD Workflows, 03 Customer Records, 04 Business Reporting, 05 Dual-SIM Carrier Routing, 06 Scratch Card OCR & Inventory, 07 5 Isolated Merchant Profiles, 08 Runs, Time & Encrypted Unit Backups, 09 Durable Carrier Response History.
+  8. *Merchant Personas & Craftsmanship Gallery (`#gallery`, `assets/images/`)*:
+     - 4-card merchant audience grid (`.audience-grid`).
+     - Added 5 compressed images from `LycoTechnologies` (all <200KB, zero 5MB images!): `lyco-development-session.jpg`, `lyco-design-review.jpg`, `lyco-product-planning.jpg`, `lyco-team-meeting.jpg`, `lyco-workshop.jpg`.
+     - Displays the core automation engineering, UX reviews, offline architecture, and field testing behind Vendora.
+  9. *Merchant Websites & Official Releases (`#websites`, `#download`)*:
+     - Clear custom domain steps (Own domain, Request connection, Renewals).
+     - Premium release card with app logo, version label `Vendora 1.0.3`, detail text, direct download button `id="apk-download"` with `?build=fa97752e018097eb`, file size `94.8 MB · Android APK`, retry button `id="retry-release"`, and release highlights.
+  10. *FAQ Accordion (`#help`) & Schema.org Discovery*:
+      - Upgraded FAQ container from generic `div` to `<section id="help">` so `scripts/build-discovery.mjs` cleanly recognizes the section.
+      - Categorized into 4 groups with 28 static `<details><summary>` cards. `npm run build:discovery` successfully synchronized all 28 visible FAQs into the JSON-LD FAQPage schema.
+  11. *Contact & Support (`#contact`)*:
+      - WhatsApp Support (+254 748 008 585), Direct Email (support@myvendora.co.ke), and Parent Company (Lyco Technologies).
+  12. *Modern Executive `/auth` & `/wdhh/` Screens (`wdhh/auth-action.css`, `auth/index.html`, `wdhh/index.html`)*:
+      - Refactored with dark navy glassmorphism (`#070c18` / `#0d1527`), subtle borders, glowing spinner, accessible eye password toggles, and responsive cards. Preserves all 13 DOM IDs and event listeners required by `auth-action.mjs` and `auth-action-controller.test.mjs`.
+  13. *Subpages Polish (`policy/index.html`, `terms/index.html`, `privacy.html`)*:
+      - Modernized headers, breadcrumbs, table-of-contents cards, and footers. All mandatory legal clauses, carrier disclosures, ODPC references, and Lyco Technologies links preserved.
+- Verification:
+  - `npm test`: **16/16 tests passed** with zero failures in 0.26s.
+  - `npm run build:discovery`: Regenerated structured data for 28 visible FAQs cleanly.
+  - `git diff --check`: 100% clean with zero whitespace or line-ending errors.
+  - Local preview server running on port 8088 (`http://localhost:8088`). Note that live `https://myvendora.co.ke` displays changes only after git commit & push to GitHub Pages.
+
 # Vendora 1.0.3 website release preparation (2026-11-02)
 
 - Prepared `RELEASE_NOTES_1.0.3.md` from the 2 November source audit: durable local transaction response history, website delivery status waits, cooldown for unchanged rejected result uploads, and current scratch-card inventory protections. Preserve the distinction between payment and delivery, and do not imply physical carrier acceptance.
