@@ -1,7 +1,7 @@
 // / note: Match the HTML revision so cached pages use the same validated release model.
-import {RELEASES_URL,availableRelease,officialRelease} from './public-model.mjs?v=2026111501';
+import {RELEASES_URL,availableRelease,officialRelease} from './public-model.mjs?v=2026121301';
 // / note: This verified artifact snapshot keeps the signed download available if the GitHub API is unavailable.
-import {PUBLISHED_RELEASES} from './release-info.mjs?v=2026111501';
+import {PUBLISHED_RELEASES} from './release-info.mjs?v=2026121301';
 
 const el = (id) => document.getElementById(id);
 async function json(url) {
@@ -29,7 +29,7 @@ function renderRelease(release, detail) {
 }
 
 function publishedDetail(release) {
-  if (!release.date) return 'Official signed Android release. Version 1.0.4, build code 4.';
+  if (!release.date) return 'Official signed Android release. Version 1.0.5, build code 5.';
   const date = new Date(release.date).toLocaleDateString('en-KE', {day: 'numeric', month: 'long', year: 'numeric'});
   return `Official release published ${date}.`;
 }

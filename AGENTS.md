@@ -514,3 +514,9 @@
 - `auth-action-controller.test.mjs` strips only static imports from the real `wdhh/auth-action.mjs`, then runs that controller in a Node VM with fake DOM nodes and Firebase SDK boundaries. The fake reset code and email are local test values; no Firebase account, one-time link, or email is contacted.
 - Coverage drives the actual eye listeners independently, real password and confirmation checks, weak/mismatched rejection before `confirmPasswordReset`, valid submit plus duplicate-event fencing, and field concealment/clearing after reset failure, success, and link retry.
 - Run `node --test auth-action-controller.test.mjs` for focused checks and `npm test` for the full public-site suite.
+
+## Release v1.0.5 (2026-12-13)
+
+- Published signed `Vendora-1.0.5.apk` (build 5): `100,203,349` bytes, SHA-256 `20047c7f2bcd21e6588d7f2a1300a45eb45624f55217c5d9d90c0943823a31f9`, cert `dcbc65a13a6615c6405a5e29bb80fdaf1f9885f820668d041a974109e389e380`, as release `v1.0.5` on `officialmrlyco/VendoraWeb` (published `2026-12-13T15:01:32Z`) and `officialmrlyco/Vendora`.
+- Updated `index.html` (cache key `?build=20047c7f2bcd21e6`, `app.mjs?v=2026121301`), `app.mjs`, `release-info.mjs`, `README.md`, `RELEASE_NOTES_1.0.5.md` and `public-model.test.mjs`; `npm test` passed 16/16.
+- Public release notes must stay in plain language for shop owners, with no developer terms and no internal verification caveats.

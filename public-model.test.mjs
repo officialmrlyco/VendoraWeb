@@ -48,23 +48,23 @@ test('published snapshot matches the visible static APK download',async()=>{
 });
 
 // / note: The fallback snapshot records the actual GitHub publication time and signed artifact digest.
-test('verified v1.0.4 fallback matches the public release metadata',()=>{
+test('verified v1.0.5 fallback matches the public release metadata',()=>{
   const published=availableRelease([],PUBLISHED_RELEASES);
-  assert.equal(published.tag,'v1.0.4');
-  assert.equal(published.date,'2026-11-15T13:28:37Z');
-  assert.equal(published.size,99956977);
-  assert.match(published.url,/Vendora-1\.0\.4\.apk\?build=bd2c5229dfe3c48f$/);
+  assert.equal(published.tag,'v1.0.5');
+  assert.equal(published.date,'2026-12-13T15:01:32Z');
+  assert.equal(published.size,100203349);
+  assert.match(published.url,/Vendora-1\.0\.5\.apk\?build=20047c7f2bcd21e6$/);
 });
 
 // / note: Keep release notes aligned with verified artifact metadata and cautious acceptance claims.
-test('1.0.4 release notes cover batched pagination, animated checkout stages, and verified metadata',async()=>{
-  const notes=await readFile(new URL('RELEASE_NOTES_1.0.4.md',import.meta.url),'utf8');
-  assert.match(notes,/Vendora 1\.0\.4 \(build 4\)/);
-  assert.match(notes,/50-item/);
-  assert.match(notes,/Animated 3-stage checkout/);
-  assert.match(notes,/99,956,977 bytes/);
-  assert.match(notes,/bd2c5229dfe3c48fff24441ca3ff44d0dd9047b8d1d69e3bc624871e94177418/);
-  assert.match(notes,/No physical handset, live payment or carrier delivery acceptance is claimed/);
+test('1.0.5 release notes cover plain-language changes and verified metadata',async()=>{
+  const notes=await readFile(new URL('RELEASE_NOTES_1.0.5.md',import.meta.url),'utf8');
+  assert.match(notes,/Vendora 1\.0\.5 \(build 5\)/);
+  assert.match(notes,/Pick your own app colour/);
+  assert.match(notes,/Simpler settings/);
+  assert.match(notes,/100,203,349 bytes/);
+  assert.match(notes,/20047c7f2bcd21e6588d7f2a1300a45eb45624f55217c5d9d90c0943823a31f9/);
+  assert.match(notes,/do not clear app data/);
 });
 
 test('public pages keep prices private and preserve the requested structure and legal disclosures',async()=>{
