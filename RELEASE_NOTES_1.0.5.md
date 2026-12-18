@@ -1,6 +1,6 @@
 # Vendora 1.0.5 (build 5)
 
-Vendora 1.0.5 makes the app steadier and simpler to set up, and lets you choose your own app colour. Install the signed update over your existing Vendora app; do not clear app data. This is version 1.0.5, build code 5, package `com.vendora.lyco.airtime`. The APK is 100,203,349 bytes with SHA-256 `20047c7f2bcd21e6588d7f2a1300a45eb45624f55217c5d9d90c0943823a31f9` and the established permanent signing certificate.
+Vendora 1.0.5 makes the app steadier and simpler to set up, and lets you choose your own app colour. Install the signed update over your existing Vendora app; do not clear app data. This is version 1.0.5, build code 5, package `com.vendora.lyco.airtime`. The APK is 100,203,349 bytes with SHA-256 `bc70920340f0306ada3116fad83b8d31ec9c55d9b85d481042d83a58afe7eceb` and the established permanent signing certificate.
 
 ## What's new
 

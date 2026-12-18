@@ -520,3 +520,9 @@
 - Published signed `Vendora-1.0.5.apk` (build 5): `100,203,349` bytes, SHA-256 `20047c7f2bcd21e6588d7f2a1300a45eb45624f55217c5d9d90c0943823a31f9`, cert `dcbc65a13a6615c6405a5e29bb80fdaf1f9885f820668d041a974109e389e380`, as release `v1.0.5` on `officialmrlyco/VendoraWeb` (published `2026-12-13T15:01:32Z`) and `officialmrlyco/Vendora`.
 - Updated `index.html` (cache key `?build=20047c7f2bcd21e6`, `app.mjs?v=2026121301`), `app.mjs`, `release-info.mjs`, `README.md`, `RELEASE_NOTES_1.0.5.md` and `public-model.test.mjs`; `npm test` passed 16/16.
 - Public release notes must stay in plain language for shop owners, with no developer terms and no internal verification caveats.
+
+## Release v1.0.5 Refreshed Signed APK (2026-12-18)
+
+- Replaced `Vendora-1.0.5.apk` on `officialmrlyco/VendoraWeb` and `officialmrlyco/Vendora` release `v1.0.5` (preserving tag `v1.0.5`, published date `2026-12-13T15:01:32Z`, filename `Vendora-1.0.5.apk`, version `1.0.5+5`, and download URL) with the newly signed build (`100,203,349` bytes, SHA-256 `bc70920340f0306ada3116fad83b8d31ec9c55d9b85d481042d83a58afe7eceb`, cert `dcbc65a13a6615c6405a5e29bb80fdaf1f9885f820668d041a974109e389e380`).
+- Renamed prior GitHub release assets to `.bak-20261213` (non-`.apk` suffix so `public-model.mjs` selects only the new `Vendora-1.0.5.apk`).
+- Updated `release-info.mjs`, `index.html` (`?build=bc70920340f0306a`, `app.mjs?v=2026121801`), `app.mjs`, `README.md`, `RELEASE_NOTES_1.0.5.md`, and `public-model.test.mjs`; `npm test` passed 16/16.

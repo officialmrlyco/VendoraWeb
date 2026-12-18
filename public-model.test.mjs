@@ -53,7 +53,7 @@ test('verified v1.0.5 fallback matches the public release metadata',()=>{
   assert.equal(published.tag,'v1.0.5');
   assert.equal(published.date,'2026-12-13T15:01:32Z');
   assert.equal(published.size,100203349);
-  assert.match(published.url,/Vendora-1\.0\.5\.apk\?build=20047c7f2bcd21e6$/);
+  assert.match(published.url,/Vendora-1\.0\.5\.apk\?build=bc70920340f0306a$/);
 });
 
 // / note: Keep release notes aligned with verified artifact metadata and cautious acceptance claims.
@@ -63,7 +63,7 @@ test('1.0.5 release notes cover plain-language changes and verified metadata',as
   assert.match(notes,/Pick your own app colour/);
   assert.match(notes,/Simpler settings/);
   assert.match(notes,/100,203,349 bytes/);
-  assert.match(notes,/20047c7f2bcd21e6588d7f2a1300a45eb45624f55217c5d9d90c0943823a31f9/);
+  assert.match(notes,/bc70920340f0306ada3116fad83b8d31ec9c55d9b85d481042d83a58afe7eceb/);
   assert.match(notes,/do not clear app data/);
 });
 

@@ -1,7 +1,7 @@
 // / note: Match the HTML revision so cached pages use the same validated release model.
-import {RELEASES_URL,availableRelease,officialRelease} from './public-model.mjs?v=2026121301';
+import {RELEASES_URL,availableRelease,officialRelease} from './public-model.mjs?v=2026121801';
 // / note: This verified artifact snapshot keeps the signed download available if the GitHub API is unavailable.
-import {PUBLISHED_RELEASES} from './release-info.mjs?v=2026121301';
+import {PUBLISHED_RELEASES} from './release-info.mjs?v=2026121801';
 
 const el = (id) => document.getElementById(id);
 async function json(url) {

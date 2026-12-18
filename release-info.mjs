@@ -12,7 +12,7 @@ export const PUBLISHED_RELEASES = [
         "name": "Vendora-1.0.5.apk",
         "browser_download_url": "https://github.com/officialmrlyco/VendoraWeb/releases/download/v1.0.5/Vendora-1.0.5.apk",
         "size": 100203349,
-        "digest": "sha256:20047c7f2bcd21e6588d7f2a1300a45eb45624f55217c5d9d90c0943823a31f9"
+        "digest": "sha256:bc70920340f0306ada3116fad83b8d31ec9c55d9b85d481042d83a58afe7eceb"
       }
     ]
   }
