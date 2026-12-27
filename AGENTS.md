@@ -526,3 +526,9 @@
 - Replaced `Vendora-1.0.5.apk` on `officialmrlyco/VendoraWeb` and `officialmrlyco/Vendora` release `v1.0.5` (preserving tag `v1.0.5`, published date `2026-12-13T15:01:32Z`, filename `Vendora-1.0.5.apk`, version `1.0.5+5`, and download URL) with the newly signed build (`100,203,349` bytes, SHA-256 `bc70920340f0306ada3116fad83b8d31ec9c55d9b85d481042d83a58afe7eceb`, cert `dcbc65a13a6615c6405a5e29bb80fdaf1f9885f820668d041a974109e389e380`).
 - Renamed prior GitHub release assets to `.bak-20261213` (non-`.apk` suffix so `public-model.mjs` selects only the new `Vendora-1.0.5.apk`).
 - Updated `release-info.mjs`, `index.html` (`?build=bc70920340f0306a`, `app.mjs?v=2026121801`), `app.mjs`, `README.md`, `RELEASE_NOTES_1.0.5.md`, and `public-model.test.mjs`; `npm test` passed 16/16.
+
+## Release v1.0.5 Refreshed Signed APK (2026-12-27)
+
+- Replaced `Vendora-1.0.5.apk` on `officialmrlyco/VendoraWeb` (release `480517167`) and `officialmrlyco/Vendora` (release `480521640`) release `v1.0.5` (preserving tag `v1.0.5`, published dates, filename `Vendora-1.0.5.apk`, version `1.0.5+5`, and download URL) with the `2026-12-23` signed build from commit `832289a` (`100,465,541` bytes / `95.8 MB`, SHA-256 `e98aff909a4af4c7f1d4bc18f8bdf54fe61c10dda728eae82ae58557f2777007`, cert `dcbc65a13a6615c6405a5e29bb80fdaf1f9885f820668d041a974109e389e380`).
+- Staged all three files under `.candidate-e98aff909a4af4c7`, verified GitHub digests, renamed prior `2026-12-18` assets to `.bak-20261218` (leaving `.bak-20261213` untouched), promoted canonical names, and updated release bodies on both repos.
+- Updated `release-info.mjs`, `index.html` (`?build=e98aff909a4af4c7`, `95.8 MB · Android APK`, `app.mjs?v=2026122701`), `app.mjs`, `README.md`, `RELEASE_NOTES_1.0.5.md`, and `public-model.test.mjs`; `npm test` passed 16/16.
