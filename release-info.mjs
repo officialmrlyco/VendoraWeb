@@ -1,18 +1,18 @@
 // / note: Verified published APK snapshot keeps the download usable during GitHub API outages.
-// / note: The 1.0.5 artifact snapshot keeps direct downloads available before GitHub metadata loads.
+// / note: The 1.0.6 artifact snapshot keeps direct downloads available before GitHub metadata loads.
 export const PUBLISHED_RELEASES = [
   {
-    "name": "Vendora 1.0.5",
-    "tag_name": "v1.0.5",
-    "published_at": "2026-12-13T15:01:32Z",
+    "name": "Vendora 1.0.6",
+    "tag_name": "v1.0.6",
+    "published_at": "2026-12-29T17:14:02Z",
     "draft": false,
     "prerelease": false,
     "assets": [
       {
-        "name": "Vendora-1.0.5.apk",
-        "browser_download_url": "https://github.com/officialmrlyco/VendoraWeb/releases/download/v1.0.5/Vendora-1.0.5.apk",
-        "size": 100465541,
-        "digest": "sha256:e98aff909a4af4c7f1d4bc18f8bdf54fe61c10dda728eae82ae58557f2777007"
+        "name": "Vendora-1.0.6.apk",
+        "browser_download_url": "https://github.com/officialmrlyco/VendoraWeb/releases/download/v1.0.6/Vendora-1.0.6.apk",
+        "size": 100662201,
+        "digest": "sha256:3a47022efe637f2408efe5e6189f6adde4e921006f79c6a391721bf2fedbb498"
       }
     ]
   }

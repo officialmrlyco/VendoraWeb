@@ -532,3 +532,11 @@
 - Replaced `Vendora-1.0.5.apk` on `officialmrlyco/VendoraWeb` (release `480517167`) and `officialmrlyco/Vendora` (release `480521640`) release `v1.0.5` (preserving tag `v1.0.5`, published dates, filename `Vendora-1.0.5.apk`, version `1.0.5+5`, and download URL) with the `2026-12-23` signed build from commit `832289a` (`100,465,541` bytes / `95.8 MB`, SHA-256 `e98aff909a4af4c7f1d4bc18f8bdf54fe61c10dda728eae82ae58557f2777007`, cert `dcbc65a13a6615c6405a5e29bb80fdaf1f9885f820668d041a974109e389e380`).
 - Staged all three files under `.candidate-e98aff909a4af4c7`, verified GitHub digests, renamed prior `2026-12-18` assets to `.bak-20261218` (leaving `.bak-20261213` untouched), promoted canonical names, and updated release bodies on both repos.
 - Updated `release-info.mjs`, `index.html` (`?build=e98aff909a4af4c7`, `95.8 MB · Android APK`, `app.mjs?v=2026122701`), `app.mjs`, `README.md`, `RELEASE_NOTES_1.0.5.md`, and `public-model.test.mjs`; `npm test` passed 16/16.
+
+## Vendora 1.0.6 (build 6) Public Release & Website Update (2026-12-29)
+
+- Published new signed release `v1.0.6` (`Vendora 1.0.6`, `published_at: 2026-12-29T17:14:02Z`) on `officialmrlyco/VendoraWeb` and `officialmrlyco/Vendora`:
+  - `Vendora-1.0.6.apk` (`100,662,201` bytes / `96.0 MB`, SHA-256 `3a47022efe637f2408efe5e6189f6adde4e921006f79c6a391721bf2fedbb498`, cert `dcbc65a13a6615c6405a5e29bb80fdaf1f9885f820668d041a974109e389e380`).
+  - `Vendora-1.0.6.apk.sha256` and `Vendora-1.0.6-build-info.json`.
+- Created `RELEASE_NOTES_1.0.6.md` and updated `release-info.mjs`, `index.html` (`?build=3a47022efe637f24`, `96.0 MB · Android APK`, `app.mjs?v=2026122901`), `app.mjs`, `README.md`, and `public-model.test.mjs` (`16/16` tests passed).
+- Kept `vendora_settings/version_update` in Firestore untouched per owner request.

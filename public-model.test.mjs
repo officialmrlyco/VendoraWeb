@@ -48,22 +48,22 @@ test('published snapshot matches the visible static APK download',async()=>{
 });
 
 // / note: The fallback snapshot records the actual GitHub publication time and signed artifact digest.
-test('verified v1.0.5 fallback matches the public release metadata',()=>{
+test('verified v1.0.6 fallback matches the public release metadata',()=>{
   const published=availableRelease([],PUBLISHED_RELEASES);
-  assert.equal(published.tag,'v1.0.5');
-  assert.equal(published.date,'2026-12-13T15:01:32Z');
-  assert.equal(published.size,100465541);
-  assert.match(published.url,/Vendora-1\.0\.5\.apk\?build=e98aff909a4af4c7$/);
+  assert.equal(published.tag,'v1.0.6');
+  assert.equal(published.date,'2026-12-29T17:14:02Z');
+  assert.equal(published.size,100662201);
+  assert.match(published.url,/Vendora-1\.0\.6\.apk\?build=3a47022efe637f24$/);
 });
 
 // / note: Keep release notes aligned with verified artifact metadata and cautious acceptance claims.
-test('1.0.5 release notes cover plain-language changes and verified metadata',async()=>{
-  const notes=await readFile(new URL('RELEASE_NOTES_1.0.5.md',import.meta.url),'utf8');
-  assert.match(notes,/Vendora 1\.0\.5 \(build 5\)/);
-  assert.match(notes,/Pick your own app colour/);
-  assert.match(notes,/Simpler settings/);
-  assert.match(notes,/100,465,541 bytes/);
-  assert.match(notes,/e98aff909a4af4c7f1d4bc18f8bdf54fe61c10dda728eae82ae58557f2777007/);
+test('1.0.6 release notes cover plain-language changes and verified metadata',async()=>{
+  const notes=await readFile(new URL('RELEASE_NOTES_1.0.6.md',import.meta.url),'utf8');
+  assert.match(notes,/Vendora 1\.0\.6 \(build 6\)/);
+  assert.match(notes,/5 distinct website skins/);
+  assert.match(notes,/Reliable sign-out and order sync/);
+  assert.match(notes,/100,662,201 bytes/);
+  assert.match(notes,/3a47022efe637f2408efe5e6189f6adde4e921006f79c6a391721bf2fedbb498/);
   assert.match(notes,/do not clear app data/);
 });
 
