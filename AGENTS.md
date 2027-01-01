@@ -1,3 +1,9 @@
+## Copyright year 2027 + legal-page dynamic year fix (2027-01-01)
+
+- Updated fallback copyright year from `2026` to `2027` in `index.html`, `terms/index.html`, and `policy/index.html`.
+- Added an inline dynamic `#year` sync script to `terms/index.html` and `policy/index.html` because neither legal page loads `app.mjs`, which previously left their copyright year stuck at `2026`.
+- Preserved legal effective dates (`Effective 8 October 2026`) and `release-info.mjs` `published_at` timestamps unchanged.
+
 ## Vendora 1.0.4 (build 4) Public Release & Website Update (2026-11-15)
 
 - Published GitHub Release `v1.0.4` (`Vendora 1.0.4`, `published_at: 2026-11-15T13:28:37Z`) on `officialmrlyco/VendoraWeb`:

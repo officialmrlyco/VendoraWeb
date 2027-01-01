@@ -135,9 +135,14 @@
       </div>
       <div class="footer-bottom">
         <span>Android USSD airtime selling automation platform for Kenya.</span>
-        <small>© <span id="year">2026</span> Vendora</small>
+        <small>© <span id="year">2027</span> Vendora</small>
       </div>
     </div>
   </footer>
+  <!-- Keep the legal-page copyright year current automatically since this page does not load app.mjs. -->
+  <script>
+    const yearEl = document.getElementById('year');
+    if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+  </script>
 </body>
 </html>
